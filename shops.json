@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "shops": [
     {
       "id": "s0001",
@@ -10,7 +10,7 @@
       "area": "大阪",
       "station": "弁天町駅（JR大阪環状線・大阪メトロ中央線）徒歩3分",
       "address": "大阪府大阪市港区波除3-1-5",
-      "cats": "5匹の看板猫。ナナは一番にお出迎えしてお客さんの足にスリスリ、ダイキチはカウンターの上で見張り、フクは初代看板猫で眠るのが特技、ラックは地域猫で近所をパトロール、と記事にある。",
+      "cats": "5匹の看板猫。ナナは一番にお出迎えしてお客さんの足にスリスリ、ダイキチはカウンターの上で見張り、フクは初代看板猫で眠るのが特技、ラックは地域猫で近所をパトロール、と記事にある。／2026年4月のグーグルの口コミ：猫がいる本屋で、本を選びつつ猫と戯れられる。",
       "cat_names": [
         "ナナ",
         "ハナ",
@@ -19,16 +19,22 @@
         "ラック"
       ],
       "status": "現役",
-      "last_seen": "2024-08",
+      "last_seen": "2026-04",
       "sources": [
         {
           "title": "【大阪・弁天町】猫好きにはたまらない本屋（anna）",
           "url": "https://anna-media.jp/archives/885980",
           "date": "2024-08",
           "type": "記事"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年4月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4SU5qUnhNMW80YlRkWVFuWnlOazloV1hWVGRtYxAB!2m1!1s0x6000e7afdd616177:0x7bf49fd3da663639",
+          "date": "2026-04",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "喫茶店ではなく本屋。",
       "lat": 34.66954,
       "lng": 135.463928
@@ -42,10 +48,10 @@
       "area": "大阪",
       "station": "天満駅（JR）徒歩1分／扇町駅（地下鉄堺筋線）徒歩3分",
       "address": "大阪府大阪市北区天神橋4-9-5",
-      "cats": "看板猫たち（複数）がホテルの廊下を歩き、気まぐれに客室に入ってくる、と記事にある。頭数・名前は記事になし。",
+      "cats": "看板猫たち（複数）がホテルの廊下を歩き、気まぐれに客室に入ってくる、と記事にある。頭数・名前は記事になし。／2026年11月のグーグルの口コミ：猫が3匹ウロウロしていて人懐っこい。",
       "cat_names": [],
       "status": "現役",
-      "last_seen": "2026-08",
+      "last_seen": "2026-11",
       "sources": [
         {
           "title": "大阪のホテルで客室にふらっと入ってきた看板猫（LIMO／Yahoo!ニュース）",
@@ -58,9 +64,15 @@
           "url": "https://www.jalan.net/yad382272/",
           "date": "",
           "type": "記事"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年11月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KUmVsUXlSa1JhUzNSR1lWUnZiR2xYWVVkNmRsRRAB!2m1!1s0x6000e6c0b4d6c4d9:0x6cd38f72301f0fbb",
+          "date": "2026-11",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "喫茶店ではなくホテル（泊まるお店）。",
       "lat": 34.705502,
       "lng": 135.511017
@@ -155,30 +167,6 @@
       "note": "1時間1100円＋1品注文の料金制で、猫カフェに近い営業のしかた（記事では「猫カフェではなく猫喫茶」と名乗っている）。載せるか判断してほしい。番地は出典になし。"
     },
     {
-      "id": "s0006",
-      "name": "猫専門店 猫まんま",
-      "kind": "猫用品のお店（もとは猫カフェ）",
-      "pref": "大阪府",
-      "city": "大阪市平野区",
-      "area": "大阪",
-      "station": "平野駅（JR）の近く",
-      "address": "",
-      "cats": "2匹の看板猫がお出迎え、と記事にある。名前は記事になし。",
-      "cat_names": [],
-      "status": "現役",
-      "last_seen": "2025-07",
-      "sources": [
-        {
-          "title": "平野元町「猫のいるカフェ ねこまんま」が猫専門店に（号外NET 平野区）",
-          "url": "https://hirano.goguynet.jp/2025/07/05/nekosenmontennekomanma2025-6gatuyoriaratanaeigyousutairuwokaisi/",
-          "date": "2025-07",
-          "type": "記事"
-        }
-      ],
-      "checked": "2026-11-29",
-      "note": "2025年6月にカフェ営業を終え、猫用品を売るお店になった。飲み物は出していない可能性が高いので、載せるか判断してほしい。番地は出典になし（国道25号線「平野元町西」交差点のすぐ近く）。"
-    },
-    {
       "id": "s0007",
       "name": "小さなお庭と猫の図書館",
       "kind": "猫の本の図書館（時間制の利用スペース・ドリンク付き）",
@@ -205,34 +193,6 @@
       "note": "出典が2019年の記事で、いまも猫がいるかは確かめられていない。喫茶店ではなく図書館（時間制）。",
       "lat": 34.68111,
       "lng": 135.50972
-    },
-    {
-      "id": "s0008",
-      "name": "中国茶とお酒のお店 㐂助",
-      "kind": "中国茶とお酒のお店",
-      "pref": "大阪府",
-      "city": "大阪市北区",
-      "area": "大阪",
-      "station": "天神橋筋六丁目駅 約5分",
-      "address": "大阪府大阪市北区黒崎町13-13",
-      "cats": "2匹と記事にある。さつきちゃんはよく相手をしてくれる。もう1匹のきすけくんは2020年1月に亡くなったと追記がある。",
-      "cat_names": [
-        "さつき"
-      ],
-      "status": "現役",
-      "last_seen": "2019-03",
-      "sources": [
-        {
-          "title": "㐂助（きすけ）（コンフィーダイニング）",
-          "url": "https://comfy-dining.com/kisuke",
-          "date": "2019-03",
-          "type": "記事"
-        }
-      ],
-      "checked": "2026-11-29",
-      "note": "出典が2019年の記事で、いまも猫がいるかは確かめられていない。夜のお店（17時から）。",
-      "lat": 34.708183,
-      "lng": 135.508408
     },
     {
       "id": "s0009",
@@ -271,21 +231,27 @@
       "area": "大阪",
       "station": "天神橋筋六丁目駅 徒歩約3分",
       "address": "大阪府大阪市北区浮田1-2-10",
-      "cats": "看板猫のくろねこスミノフくん。店内を散歩したり、ソファで休んだりしていた、と記事にある。",
+      "cats": "看板猫のくろねこスミノフくん。店内を散歩したり、ソファで休んだりしていた、と記事にある。／2025年3月のグーグルの口コミ：たまに黒猫に会える。",
       "cat_names": [
         "スミノフ"
       ],
       "status": "現役",
-      "last_seen": "2019-05",
+      "last_seen": "2025-03",
       "sources": [
         {
           "title": "喫茶 / 喫酒 Neighbor（コンフィーダイニング）",
           "url": "https://comfy-dining.com/neighbor",
           "date": "2019-05",
           "type": "記事"
+        },
+        {
+          "title": "Googleマップの口コミ（2025年3月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTUNROF9iXzV3RRAB!2m1!1s0x6000e6be8945f6fd:0x653aa5bd33f02a08",
+          "date": "2025-03",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "出典が2019年の記事で、いまも猫がいるかは確かめられていない。",
       "lat": 34.709248,
       "lng": 135.508926
@@ -521,7 +487,7 @@
       "area": "大阪",
       "station": "千林駅・千林大宮駅・太子橋今市駅の近く",
       "address": "大阪府大阪市旭区今市1丁目6-14",
-      "cats": "猫は住まいとお店を自由に行き来していて、2階でのんびりしていることも多い。夕方以降のほうが見られる確率が高い、とお店のサイトにある。",
+      "cats": "猫は住まいとお店を自由に行き来していて、2階でのんびりしていることも多い。夕方以降のほうが見られる確率が高い、とお店のサイトにある。／2026年11月のグーグルの口コミ：店主さんが猫を連れてきてくれた。／2026年3月のグーグルの口コミ：猫が2匹いて人懐こい。",
       "cat_names": [],
       "status": "現役",
       "last_seen": "2026-11",
@@ -531,9 +497,21 @@
           "url": "https://cafe-aozora.com/",
           "date": "2026-11",
           "type": "お店の発信"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年11月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xjNE1YcFBhMnBWUmsxWE4wUk1UVEpaTWpablMxRRAB!2m1!1s0x6000e16d6a0076cb:0xfaf07394ba2cf045",
+          "date": "2026-11",
+          "type": "口コミ"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年3月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xkYWJqTjJMVkkzUjA4Mk9VaE9NRk4zU2paTkxWRRAB!2m1!1s0x6000e16d6a0076cb:0xfaf07394ba2cf045",
+          "date": "2026-03",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "お店のサイトは2026年11月の日替わり献立が載っていて、いまも更新されている。",
       "lat": 34.72673,
       "lng": 135.552597
@@ -547,8 +525,11 @@
       "area": "大阪",
       "station": "ベルファ都島から自転車で約3分",
       "address": "大阪府大阪市都島区友渕町3-8-23",
-      "cats": "猫たちが、初めて訪れる人にもそっと寄り添ってくれる、と記事にある。",
-      "cat_names": [],
+      "cats": "猫たちが、初めて訪れる人にもそっと寄り添ってくれる、と記事にある。／2025年9月のグーグルの口コミ：おとちゃんとひめちゃんが出迎えてくれる。",
+      "cat_names": [
+        "おと",
+        "ひめ"
+      ],
       "status": "現役",
       "last_seen": "2026-01",
       "sources": [
@@ -557,9 +538,15 @@
           "url": "https://dch-osaka.com/nekonoakubi-20260109-tomo/",
           "date": "2026-01",
           "type": "記事"
+        },
+        {
+          "title": "Googleマップの口コミ（2025年9月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2sxTlVXYzJjVTh3WjNreVoweFBTVmN0Ukd4V2QzYxAB!2m1!1s0x6000e17e3688e9ab:0x8becc65d37bf4eea",
+          "date": "2025-09",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "",
       "lat": 34.720509,
       "lng": 135.530136
@@ -573,19 +560,25 @@
       "area": "大阪",
       "station": "桜井駅（阪急箕面線）",
       "address": "",
-      "cats": "たまに看板猫がいる、とお店のnoteにある。",
+      "cats": "たまに看板猫がいる、とお店のnoteにある。／2025年1月のグーグルの口コミ：老猫がいる（そのため中学生以下の子どもは不可）。",
       "cat_names": [],
       "status": "現役",
-      "last_seen": "",
+      "last_seen": "2025-01",
       "sources": [
         {
           "title": "それはさうと、ハコネコ堂で。（お店のnote）",
           "url": "https://note.com/haconecodou",
           "date": "",
           "type": "お店の発信"
+        },
+        {
+          "title": "Googleマップの口コミ（2025年1月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNfdFlpNUdREAE!2m1!1s0x6000fa6f68cb82af:0xc34e493c0a53bd22",
+          "date": "2025-01",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "お店のnoteの記事は日付が「5年前」としか出ず、時期ははっきりしない。番地は出典になし。子ども連れは不可とある。"
     },
     {
@@ -597,21 +590,27 @@
       "area": "大阪",
       "station": "藤井寺駅（近鉄南大阪線）すぐ",
       "address": "大阪府藤井寺市岡1-15-21",
-      "cats": "看板猫はノルウェージャンフォレストキャットのモカ、と商店街の紹介ページにある。",
+      "cats": "看板猫はノルウェージャンフォレストキャットのモカ、と商店街の紹介ページにある。／2024年1月のグーグルの口コミ：看板猫はとてもきれいで大人しい。",
       "cat_names": [
         "モカ"
       ],
       "status": "現役",
-      "last_seen": "",
+      "last_seen": "2024-01",
       "sources": [
         {
           "title": "珈琲館 まつ川（大阪商店街情報）",
           "url": "https://osaka-shotengai-info.com/shop/coffee-shop-matukawa/",
           "date": "",
           "type": "記事"
+        },
+        {
+          "title": "Googleマップの口コミ（2024年1月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUROb29HUkd3EAE!2m1!1s0x6000d871557baaab:0x7d90c07c7922cee7",
+          "date": "2024-01",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "出典に日付がない。",
       "lat": 34.571793,
       "lng": 135.595764
@@ -653,19 +652,31 @@
       "area": "大阪",
       "station": "長田駅（大阪メトロ中央線）徒歩4分",
       "address": "大阪府東大阪市長田東3-2-43",
-      "cats": "店内で猫が飼われている、と記事にある。ママさんは捨て猫や捨て犬の保護・里親探しをしている。",
+      "cats": "店内で猫が飼われている、と記事にある。ママさんは捨て猫や捨て犬の保護・里親探しをしている。／2026年9月のグーグルの口コミ：看板猫たちが触らせてくれた。／2026年9月のグーグルの口コミ：訪れたときは1匹がリードでつながれた状態で触れ合えた。",
       "cat_names": [],
       "status": "現役",
-      "last_seen": "2023-09",
+      "last_seen": "2026-09",
       "sources": [
         {
           "title": "cafe calm（ピカッと東大阪）",
           "url": "https://pikahiga.jp/eat/15305/",
           "date": "2023-09",
           "type": "記事"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年9月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pRek9WUlVTbG90UlRWQlJFeEpVVkl0Y2s5bVRGRRAB!2m1!1s0x6000dff05a361bc7:0x5e22d59ff3767138",
+          "date": "2026-09",
+          "type": "口コミ"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年9月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xCS2RFZHZPWE5JZUVZeGMyUklTemRFZWtwWFNHYxAB!2m1!1s0x6000dff05a361bc7:0x5e22d59ff3767138",
+          "date": "2026-09",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "記事に日付がなく、写真の時期（2023年8〜9月）から時期を見ている。",
       "lat": 34.680412,
       "lng": 135.593506
@@ -679,19 +690,25 @@
       "area": "大阪",
       "station": "",
       "address": "大阪府大阪市住吉区万代6-20-13",
-      "cats": "店に猫がいる、と2025年11月の口コミにある。",
+      "cats": "店に猫がいる、と2025年11月の口コミにある。／2026年3月のグーグルの口コミ：猫が2匹いる。",
       "cat_names": [],
       "status": "現役",
-      "last_seen": "2025-11",
+      "last_seen": "2026-03",
       "sources": [
         {
           "title": "夜喫茶シンデレラのクチコミ（Yahoo!マップ）",
           "url": "https://map.yahoo.co.jp/v3/place/hxp-Ya7tXbg/review",
           "date": "2025-11",
           "type": "口コミ"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年3月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21SeFFsRXdVbEJ1VmpWVVVISnhRMGh3U25Sb1JWRRAB!2m1!1s0x6000ddab4e50ee19:0x56e65f0fb2cbcb10",
+          "date": "2026-03",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "出典は口コミのみ。住所は前の表と検索結果によるもので、読んだ口コミページには番地がなかった。",
       "lat": 34.61179,
       "lng": 135.499557
@@ -761,22 +778,28 @@
       "area": "大阪",
       "station": "",
       "address": "大阪府池田市満寿美町13-7",
-      "cats": "看板猫のこんぶ（オス）とほっけ（メス）が毎日元気に過ごしている。子猫がいるときもある、とお店のサイトにある。猫カフェではない。",
+      "cats": "看板猫のこんぶ（オス）とほっけ（メス）が毎日元気に過ごしている。子猫がいるときもある、とお店のサイトにある。猫カフェではない。／2026年7月のグーグルの口コミ：猫がかわいかった。",
       "cat_names": [
         "こんぶ",
         "ほっけ"
       ],
       "status": "現役",
-      "last_seen": "2023-03",
+      "last_seen": "2026-07",
       "sources": [
         {
           "title": "ルークカフェ（お店のサイト）",
           "url": "https://cremona-luke.com/coffee/lukecafe/",
           "date": "2023-03",
           "type": "お店の発信"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年7月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2swelVXMUNWVzlSYnpWcFFVeElMVnB6TTBjeFJHYxAB!2m1!1s0x6000f0c681a629f7:0x7d29f64c456e89b1",
+          "date": "2026-07",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "お店のサイトに日付はなく、2023年の表示から時期を見ている。",
       "lat": 34.816124,
       "lng": 135.426498
@@ -790,21 +813,27 @@
       "area": "大阪",
       "station": "中崎町駅 徒歩2分",
       "address": "大阪府大阪市北区中崎3丁目2-10",
-      "cats": "保護猫の猫店長サブレくんが、入店時に駆け寄って膝に乗り、なでさせてくれた、と記事にある。日によって店員猫は変わる。猫カフェではない。",
+      "cats": "保護猫の猫店長サブレくんが、入店時に駆け寄って膝に乗り、なでさせてくれた、と記事にある。日によって店員猫は変わる。猫カフェではない。／2026年2月のグーグルの口コミ：店長のサブレくんが気まぐれに足元に寄ってくる。",
       "cat_names": [
         "サブレ"
       ],
       "status": "現役",
-      "last_seen": "2023-04",
+      "last_seen": "2026-02",
       "sources": [
         {
           "title": "【中崎町】猫とまったり過ごせる古民家カフェ「ピピネラキッチン」（ゼック梅田ノース）",
           "url": "https://gex.co.jp/umeda/archives/3774",
           "date": "2023-04",
           "type": "記事"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年2月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwWk5uWTRUblpIVFRKaFZVVkdaRll4Y0haeVRHYxAB!2m1!1s0x6000e6967581c039:0xccb7bace818004e5",
+          "date": "2026-02",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "",
       "lat": 34.708179,
       "lng": 135.504883
@@ -900,19 +929,31 @@
       "area": "大阪",
       "station": "星田南病院の近く",
       "address": "大阪府交野市妙見坂3-14-8",
-      "cats": "オーナーの愛猫にあいさつさせてもらった、と記事にある。",
+      "cats": "オーナーの愛猫にあいさつさせてもらった、と記事にある。／2026年7月のグーグルの口コミ：猫と触れ合えた。／2026年5月のグーグルの口コミ：猫たちがいて、膝に乗ってくれる子もいた。",
       "cat_names": [],
       "status": "現役",
-      "last_seen": "2021-02",
+      "last_seen": "2026-07",
       "sources": [
         {
           "title": "星田南病院の近くに猫な『アブニールブリアン』っていうカフェがある！（交野タイムズ）",
           "url": "https://www.katano-times.com/archives/55502750.html",
           "date": "2021-02",
           "type": "記事"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年7月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WS09YRnpTMmRmT1VwNU4zaDZjaTFFY2pSd2NsRRAB!2m1!1s0x600119c74d51097d:0x7b1458ab17e55fb8",
+          "date": "2026-07",
+          "type": "口コミ"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年5月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xBM1ptZDRVVW96WjFCWk5qZEhNMnQzTlZReWMxRRAB!2m1!1s0x600119c74d51097d:0x7b1458ab17e55fb8",
+          "date": "2026-05",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "出典の記事には頭数がない。検索結果の動画の紹介では「猫は8匹」とあったが、確かめていない。",
       "lat": 34.767105,
       "lng": 135.676468
@@ -1032,22 +1073,28 @@
       "area": "大阪",
       "station": "北巽駅 徒歩15分",
       "address": "大阪府大阪市生野区巽西1-2-32",
-      "cats": "たまに看板猫のマメキチ、と思いきやナギちゃんが現れる。マメキチは人見知りでかなりレア、と口コミにある。",
+      "cats": "たまに看板猫のマメキチ、と思いきやナギちゃんが現れる。マメキチは人見知りでかなりレア、と口コミにある。／2026年10月のグーグルの口コミ：マメキチくんに会えた。ナギちゃんもいる。",
       "cat_names": [
         "マメキチ",
         "ナギ"
       ],
       "status": "現役",
-      "last_seen": "2020-09",
+      "last_seen": "2026-10",
       "sources": [
         {
           "title": "マメキチ喫茶の口コミ（Retty）",
           "url": "https://retty.me/area/PRE27/ARE616/SUB9704/100001555351/46669297/",
           "date": "2020-09",
           "type": "口コミ"
+        },
+        {
+          "title": "Googleマップの口コミ（2026年10月）",
+          "url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pVMk1FZzBibU5YWlVWUmJUSldjMms1TjIxdmJuYxAB!2m1!1s0x6000df5fa3082275:0x221cab7d9b613c46",
+          "date": "2026-10",
+          "type": "口コミ"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "note": "出典は2020年の口コミ。",
       "lat": 34.651871,
       "lng": 135.544083
@@ -1055,10 +1102,10 @@
   ],
   "areas": [
     {
-      "name": "大阪（前の表の候補も確認）",
+      "name": "大阪（前の表の候補・グーグルの口コミも確認）",
       "pref": "大阪府",
-      "checked": "2026-11-29",
-      "found": 38
+      "checked": "2026-11-30",
+      "found": 36
     }
   ],
   "excluded": [
@@ -1306,6 +1353,20 @@
       "reason": "前の表の候補。お店のThreadsに「気まぐれに看板猫がいる」とあると検索結果に出たが、開いて確かめられていない。読めた記事（2025年3月）には猫の記述がなかった。次回確認する。",
       "url": "",
       "checked": "2026-11-29"
+    },
+    {
+      "name": "猫専門店 猫まんま",
+      "pref": "大阪府",
+      "reason": "グーグルマップでお店が「閉店」になっている（2026-11-30確認）。台帳から外した。",
+      "url": "https://maps.google.com/?cid=6859808429305611861&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "中国茶とお酒のお店 㐂助",
+      "pref": "大阪府",
+      "reason": "グーグルマップでお店が「閉店」になっている（2026-11-30確認）。台帳から外した。",
+      "url": "https://maps.google.com/?cid=11638911496808526232&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "checked": "2026-11-30"
     }
   ]
 }
