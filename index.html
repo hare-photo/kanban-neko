@@ -80,6 +80,19 @@ h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0 0 2px; lette
 .chips.sub .chip { border-radius: 8px; font-size: .8rem; padding: 5px 11px; }
 .chip .n { opacity: .7; margin-left: 3px; font-size: .75em; }
 
+.more { margin-top: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.more summary { cursor: pointer; list-style: none; padding: 10px 14px; font-size: .88rem; font-weight: 700; color: var(--accent); display: flex; justify-content: space-between; align-items: center; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after { content: '＋'; color: var(--muted); }
+.more[open] summary::after { content: '－'; }
+.more .badge { background: var(--accent); color: #fff; border-radius: 999px; font-size: .72rem; padding: 1px 8px; margin-left: 6px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; padding: 4px 14px 14px; }
+.grid label { display: flex; flex-direction: column; gap: 4px; font-size: .75rem; color: var(--muted); min-width: 0; }
+.grid select { font: inherit; font-size: .9rem; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); min-width: 0; width: 100%; }
+.grid .reset { grid-column: 1 / -1; justify-self: start; font: inherit; font-size: .8rem; color: var(--accent); background: none; border: 0; padding: 2px 0; cursor: pointer; text-decoration: underline; }
+.stype { display: inline-block; font-size: .68rem; font-weight: 700; padding: 0 6px; border-radius: 4px; margin-right: 4px; background: var(--unknown-soft); color: var(--unknown); }
+.stype.t-shop { background: var(--good-soft); color: var(--good); }
+.stype.t-review { background: var(--past-soft); color: var(--past); }
 .count { color: var(--muted); font-size: .82rem; margin: 10px 2px; }
 
 .card {
@@ -150,6 +163,21 @@ details.log summary { cursor: pointer; font-weight: 700; font-size: .9rem; }
   <div class="chips" id="regions" role="group" aria-label="地方"></div>
   <div class="chips sub" id="prefs" role="group" aria-label="都道府県" hidden></div>
   <div class="chips sub" id="states" role="group" aria-label="猫の状態"></div>
+  <details class="more" id="more">
+    <summary><span>くわしく絞り込む・並べ替え<span class="badge" id="moreBadge" hidden></span></span></summary>
+    <div class="grid">
+      <label>猫を確認した年<select id="fYear"></select></label>
+      <label>お店の種類<select id="fKind"></select></label>
+      <label>市区町村<select id="fCity"></select></label>
+      <label>出典の種類<select id="fSrc"></select></label>
+      <label>並べ替え<select id="fSort">
+        <option value="area">地域順</option>
+        <option value="new">確認が新しい順</option>
+        <option value="old">確認が古い順</option>
+      </select></label>
+      <button type="button" class="reset" id="fReset">条件をすべて外す</button>
+    </div>
+  </details>
 
   <div id="mapBox" hidden>
     <div id="map" aria-label="お店の地図"></div>
@@ -181,6 +209,20 @@ const REGIONS = {
 };
 const STATES = [['all','すべて'], ['現役','いま猫がいる'], ['過去','以前いた'], ['不明','わからない']];
 const STATE_LABEL = { '現役': ['now','いま猫がいる'], '過去': ['past','以前いた'], '不明': ['unknown','いるかわからない'] };
+
+// お店の種類は、台帳の「種類」の言葉から大まかに分ける（1軒が2つに入ることもある）
+const KINDS = [
+  ['喫茶店・カフェ', /喫茶|カフェ|珈琲|コーヒー|cafe|caffe/i],
+  ['バー・居酒屋', /バー|bar|居酒屋|呑み|喫酒/i],
+  ['食事のお店', /食堂|カレー|タコス|定食|ビストロ|料理|ランチ/i],
+  ['宿', /ホテル|宿|ホステル|旅館/i],
+  ['本・雑貨・その他', /本|書|図書館|雑貨|用品|ギャラリー/i]
+];
+const kindsOf = s => { const t = [s.kind, s.name].join(' '); const k = KINDS.filter(([, re]) => re.test(t)).map(([n]) => n); return k.length ? k : ['本・雑貨・その他']; };
+const SRC_TYPES = { '記事': '', 'お店の発信': 't-shop', '口コミ': 't-review' };
+const yearOf = s => { const m = String(s.last_seen || '').match(/^(\d{4})/); return m ? Number(m[1]) : null; };
+const yearKey = s => { const y = yearOf(s); return y == null ? 'なし' : (y <= 2020 ? '〜2020' : String(y)); };
+const f = { year: '', kind: '', city: '', src: '', sort: 'area' };
 
 let data = { shops: [], areas: [] };
 let region = 'すべて', pref = 'すべて', state = 'all';
@@ -219,7 +261,7 @@ function drawFilters() {
   r.append(chip('すべて', region === 'すべて', () => { region = 'すべて'; pref = 'すべて'; render(); }, shops.length));
   Object.entries(REGIONS).forEach(([name, prefs]) => {
     const n = shops.filter(s => prefs.includes(s.pref)).length;
-    r.append(chip(name, region === name, () => { region = name; pref = 'すべて'; render(); }, n));
+    r.append(chip(name, region === name, () => { region = name; pref = 'すべて'; f.city = ''; render(); }, n));
   });
 
   const p = $('prefs'); p.innerHTML = '';
@@ -229,18 +271,48 @@ function drawFilters() {
     const byPref = countBy(shops, s => s.pref);
     p.append(chip(region + 'ぜんぶ', pref === 'すべて', () => { pref = 'すべて'; render(); }));
     REGIONS[region].forEach(name => {
-      p.append(chip(shortPref(name), pref === name, () => { pref = name; render(); }, byPref[name] || 0));
+      p.append(chip(shortPref(name), pref === name, () => { pref = name; f.city = ''; render(); }, byPref[name] || 0));
     });
   }
 
   const st = $('states'); st.innerHTML = '';
   STATES.forEach(([key, label]) => st.append(chip(label, state === key, () => { state = key; render(); })));
+  drawSelects();
+}
+
+// 「くわしく絞り込む」の選択肢を、いま当てはまるお店の数つきで作る
+function drawSelects() {
+  const inArea = data.shops.filter(s => pref !== 'すべて' ? s.pref === pref : (region === 'すべて' || REGIONS[region].includes(s.pref)));
+  const fill = (id, key, items, allLabel) => {
+    const el = $(id);
+    if (key && !items.some(([v]) => v === key)) items.push([key, key, 0]);
+    el.innerHTML = `<option value="">${allLabel}</option>` + items.map(([v, label, n]) => `<option value="${esc(v)}">${esc(label)}（${n}）</option>`).join('');
+    el.value = key;
+  };
+  const yc = countBy(inArea, yearKey);
+  const years = Object.keys(yc).filter(k => /^\d{4}$/.test(k)).sort((a, b) => b - a).map(y => [y, y + '年', yc[y]]);
+  if (yc['〜2020']) years.push(['〜2020', '2020年以前', yc['〜2020']]);
+  if (yc['なし']) years.push(['なし', '時期がわからない', yc['なし']]);
+  fill('fYear', f.year, years, 'すべての年');
+  const kc = {}; inArea.forEach(s => kindsOf(s).forEach(k => kc[k] = (kc[k] || 0) + 1));
+  fill('fKind', f.kind, KINDS.map(([n]) => n).filter(n => kc[n]).map(n => [n, n, kc[n]]), 'すべての種類');
+  const cc = countBy(inArea.filter(s => s.city), s => s.city);
+  fill('fCity', f.city, Object.keys(cc).sort((a, b) => a.localeCompare(b, 'ja')).map(c => [c, c, cc[c]]), 'すべての市区町村');
+  const sc = {}; inArea.forEach(s => new Set((s.sources || []).map(x => x.type).filter(Boolean)).forEach(t => sc[t] = (sc[t] || 0) + 1));
+  fill('fSrc', f.src, Object.keys(SRC_TYPES).filter(t => sc[t]).map(t => [t, t + 'がある', sc[t]]), 'すべての出典');
+  $('fSort').value = f.sort;
+  const n = ['year', 'kind', 'city', 'src'].filter(k => f[k]).length;
+  $('moreBadge').hidden = !n; $('moreBadge').textContent = n ? n + '件' : '';
 }
 
 function matches(s) {
   if (pref !== 'すべて') { if (s.pref !== pref) return false; }
   else if (region !== 'すべて' && !REGIONS[region].includes(s.pref)) return false;
   if (state !== 'all' && (s.status || '不明') !== state) return false;
+  if (f.year && yearKey(s) !== f.year) return false;
+  if (f.kind && !kindsOf(s).includes(f.kind)) return false;
+  if (f.city && s.city !== f.city) return false;
+  if (f.src && !(s.sources || []).some(x => x.type === f.src)) return false;
   const words = $('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   if (!words.length) return true;
   const hay = [s.name, s.kind, s.pref, s.city, s.area, s.station, s.address, s.cats, (s.cat_names || []).join(' ')].join(' ').toLowerCase();
@@ -249,14 +321,15 @@ function matches(s) {
 
 function card(s) {
   const [cls, label] = STATE_LABEL[s.status] || STATE_LABEL['不明'];
-  const where = [s.city, s.station ? s.station + ' 近く' : ''].filter(Boolean).join('・');
+  const where = [s.city, s.station ? (/近く|徒歩|すぐ|分/.test(s.station) ? s.station : s.station + ' 近く') : ''].filter(Boolean).join('・');
   const names = (s.cat_names || []).length ? `<b>${esc(s.cat_names.join('、'))}</b>　` : '';
   const mapQ = encodeURIComponent([s.name, s.address || s.city || s.pref].filter(Boolean).join(' '));
   const sources = (s.sources || []).map(src => {
     const u = safeUrl(src.url);
     const t = esc(src.title || src.url || '出典');
     const d = src.date ? `（${fmtMonth(src.date)}）` : '';
-    return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t}</a>` : t}${d}</li>`;
+    const ty = src.type && src.type in SRC_TYPES ? `<span class="stype ${SRC_TYPES[src.type]}">${esc(src.type)}</span>` : '';
+    return `<li>${ty}${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t}</a>` : t}${d}</li>`;
   }).join('');
   return `
   <article class="card ${s.status === '過去' ? 'is-past' : ''}" id="shop-${esc(s.id)}">
@@ -407,6 +480,10 @@ document.addEventListener('click', e => {
 function render(fromMap) {
   if (!fromMap) drawFilters();
   let list = data.shops.filter(matches);
+  if (f.sort !== 'area') {
+    const v = s => String(s.last_seen || '');
+    list = list.slice().sort((a, b) => f.sort === 'new' ? v(b).localeCompare(v(a)) : (v(a) || '9999').localeCompare(v(b) || '9999'));
+  }
   const all = list.length;
   if (view === 'map' && map) {
     if (!fromMap) drawPins(list);
@@ -440,6 +517,9 @@ function drawLog() {
 
 $('q').addEventListener('input', () => render());
 $('vList').addEventListener('click', () => setView('list'));
+[['fYear', 'year'], ['fKind', 'kind'], ['fCity', 'city'], ['fSrc', 'src'], ['fSort', 'sort']].forEach(([id, k]) =>
+  $(id).addEventListener('change', e => { f[k] = e.target.value; if (k === 'sort' && !f.sort) f.sort = 'area'; render(); }));
+$('fReset').addEventListener('click', () => { Object.assign(f, { year: '', kind: '', city: '', src: '', sort: 'area' }); render(); });
 $('vMap').addEventListener('click', () => setView('map'));
 
 fetch('shops.json', { cache: 'no-cache' })

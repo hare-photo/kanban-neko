@@ -24,7 +24,8 @@
         {
           "title": "【大阪・弁天町】猫好きにはたまらない本屋（anna）",
           "url": "https://anna-media.jp/archives/885980",
-          "date": "2024-08"
+          "date": "2024-08",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -49,12 +50,14 @@
         {
           "title": "大阪のホテルで客室にふらっと入ってきた看板猫（LIMO／Yahoo!ニュース）",
           "url": "https://news.yahoo.co.jp/articles/eed7f6fef1e57a30f611ed8adb8efb4a56fc180f",
-          "date": "2026-08"
+          "date": "2026-08",
+          "type": "記事"
         },
         {
           "title": "ホテルダイキ（じゃらん）住所・アクセス",
           "url": "https://www.jalan.net/yad382272/",
-          "date": ""
+          "date": "",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -82,7 +85,8 @@
         {
           "title": "猫とコーヒー好き必見！「Cafe Etoile」（mediall）",
           "url": "https://mediall.jp/food/22218",
-          "date": "2023-11"
+          "date": "2023-11",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -109,7 +113,8 @@
         {
           "title": "本町の雑貨バー『福猫堂』の看板猫に会ってきた。（コンフィーダイニング）",
           "url": "https://comfy-dining.com/fukunekodoh",
-          "date": "2019-05"
+          "date": "2019-05",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -136,12 +141,14 @@
         {
           "title": "猫喫茶の看板猫が話題に（まいどなニュース）",
           "url": "https://maidonanews.jp/article/16024715",
-          "date": "2025-09"
+          "date": "2025-09",
+          "type": "記事"
         },
         {
           "title": "枚方にあるノスタルジックカフェ「猫喫茶ネコブ」（ことりっぷ）行き方",
           "url": "https://co-trip.jp/article/714645",
-          "date": ""
+          "date": "",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -164,7 +171,8 @@
         {
           "title": "平野元町「猫のいるカフェ ねこまんま」が猫専門店に（号外NET 平野区）",
           "url": "https://hirano.goguynet.jp/2025/07/05/nekosenmontennekomanma2025-6gatuyoriaratanaeigyousutairuwokaisi/",
-          "date": "2025-07"
+          "date": "2025-07",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -189,7 +197,8 @@
         {
           "title": "司書猫のいる『小さなお庭と猫の図書館』（コンフィーダイニング）",
           "url": "https://comfy-dining.com/neko-tosyokan",
-          "date": "2019-05"
+          "date": "2019-05",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -216,7 +225,8 @@
         {
           "title": "㐂助（きすけ）（コンフィーダイニング）",
           "url": "https://comfy-dining.com/kisuke",
-          "date": "2019-03"
+          "date": "2019-03",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -243,7 +253,8 @@
         {
           "title": "Bistro A La Maison Francais（コンフィーダイニング）",
           "url": "https://comfy-dining.com/bistro-a-la-maison-francais",
-          "date": "2019-08"
+          "date": "2019-08",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -270,7 +281,8 @@
         {
           "title": "喫茶 / 喫酒 Neighbor（コンフィーダイニング）",
           "url": "https://comfy-dining.com/neighbor",
-          "date": "2019-05"
+          "date": "2019-05",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -297,7 +309,8 @@
         {
           "title": "ンケリコ（コンフィーダイニング）",
           "url": "https://comfy-dining.com/nkeriko",
-          "date": "2019-04"
+          "date": "2019-04",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -324,7 +337,8 @@
         {
           "title": "古民家カフェ『チャイ工房』（コンフィーダイニング）",
           "url": "https://comfy-dining.com/chai-labo",
-          "date": "2019-05"
+          "date": "2019-05",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -349,7 +363,8 @@
         {
           "title": "純喫茶『珈琲館サモア』（コンフィーダイニング）",
           "url": "https://comfy-dining.com/samoa",
-          "date": "2019-04"
+          "date": "2019-04",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -376,7 +391,8 @@
         {
           "title": "立ち呑み『ねこ陣』（コンフィーダイニング）",
           "url": "https://comfy-dining.com/neko-jin",
-          "date": "2019-12"
+          "date": "2019-12",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -402,7 +418,8 @@
         {
           "title": "南堀江の台湾カフェ『ダイヤメゾン』（コンフィーダイニング）",
           "url": "https://comfy-dining.com/daiya-maison-3mtp",
-          "date": "2019-11"
+          "date": "2019-11",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -429,7 +446,8 @@
         {
           "title": "旧ヤム邸 空堀店 たろうの誕生日会（コンフィーダイニング）",
           "url": "https://comfy-dining.com/kyu-yam-tei-3",
-          "date": "2019-08"
+          "date": "2019-08",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -457,7 +475,8 @@
         {
           "title": "関西の猫のいる宿14選（ゆずトリップ）",
           "url": "https://yuzutrip.com/neko-yado-kansai/",
-          "date": "2026-09"
+          "date": "2026-09",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -484,7 +503,8 @@
         {
           "title": "【タマイチ】創業90年超。新世界最古の喫茶店（コトリス）",
           "url": "https://note.com/kotorisu/n/n26f2cbda7acd",
-          "date": "2020-11"
+          "date": "2020-11",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -509,7 +529,8 @@
         {
           "title": "あおぞら珈琲店（お店のサイト・よくある質問）",
           "url": "https://cafe-aozora.com/",
-          "date": "2026-11"
+          "date": "2026-11",
+          "type": "お店の発信"
         }
       ],
       "checked": "2026-11-29",
@@ -534,7 +555,8 @@
         {
           "title": "《都島区》猫に癒され、子どもたちが集う「カフェネコのあくび」（ドットコムおおさか）",
           "url": "https://dch-osaka.com/nekonoakubi-20260109-tomo/",
-          "date": "2026-01"
+          "date": "2026-01",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -559,7 +581,8 @@
         {
           "title": "それはさうと、ハコネコ堂で。（お店のnote）",
           "url": "https://note.com/haconecodou",
-          "date": ""
+          "date": "",
+          "type": "お店の発信"
         }
       ],
       "checked": "2026-11-29",
@@ -584,7 +607,8 @@
         {
           "title": "珈琲館 まつ川（大阪商店街情報）",
           "url": "https://osaka-shotengai-info.com/shop/coffee-shop-matukawa/",
-          "date": ""
+          "date": "",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -611,7 +635,8 @@
         {
           "title": "cafe kirsche（フードプレイス）",
           "url": "https://foodplace.jp/cafekirsche/",
-          "date": ""
+          "date": "",
+          "type": "お店の発信"
         }
       ],
       "checked": "2026-11-29",
@@ -636,7 +661,8 @@
         {
           "title": "cafe calm（ピカッと東大阪）",
           "url": "https://pikahiga.jp/eat/15305/",
-          "date": "2023-09"
+          "date": "2023-09",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -661,7 +687,8 @@
         {
           "title": "夜喫茶シンデレラのクチコミ（Yahoo!マップ）",
           "url": "https://map.yahoo.co.jp/v3/place/hxp-Ya7tXbg/review",
-          "date": "2025-11"
+          "date": "2025-11",
+          "type": "口コミ"
         }
       ],
       "checked": "2026-11-29",
@@ -688,7 +715,8 @@
         {
           "title": "【摂津・千里丘】Coffee＆北新地カレー VINROSEへ行ってきました（TOKK関西）",
           "url": "https://tokk-kansai.jp/contents/area/ibaraki-settsu/gourmet/vinrose-coffee-260305/",
-          "date": "2026-03"
+          "date": "2026-03",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -715,7 +743,8 @@
         {
           "title": "niche cafeからniche coffee roasteryに！（号外NET 摂津市）",
           "url": "https://settsu.goguynet.jp/2024/08/30/niche-coffee-roastery/",
-          "date": "2024-08"
+          "date": "2024-08",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -743,7 +772,8 @@
         {
           "title": "ルークカフェ（お店のサイト）",
           "url": "https://cremona-luke.com/coffee/lukecafe/",
-          "date": "2023-03"
+          "date": "2023-03",
+          "type": "お店の発信"
         }
       ],
       "checked": "2026-11-29",
@@ -770,7 +800,8 @@
         {
           "title": "【中崎町】猫とまったり過ごせる古民家カフェ「ピピネラキッチン」（ゼック梅田ノース）",
           "url": "https://gex.co.jp/umeda/archives/3774",
-          "date": "2023-04"
+          "date": "2023-04",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -797,7 +828,8 @@
         {
           "title": "天神橋筋六丁目に魅惑の三毛猫がいるカフェバー（PECO／猫びより2017年5月号より）",
           "url": "https://peco-japan.com/71935",
-          "date": "2017-05"
+          "date": "2017-05",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -822,7 +854,8 @@
         {
           "title": "cafe de aya（お店のサイト）",
           "url": "https://www.cafe-de-aya.com/",
-          "date": "2025"
+          "date": "2025",
+          "type": "お店の発信"
         }
       ],
       "checked": "2026-11-29",
@@ -849,7 +882,8 @@
         {
           "title": "TACOS BAR ADOで猫に癒され…（おでかけブログ）",
           "url": "https://odekake.blog/tacos-bar-ado/",
-          "date": "2024-03"
+          "date": "2024-03",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -874,7 +908,8 @@
         {
           "title": "星田南病院の近くに猫な『アブニールブリアン』っていうカフェがある！（交野タイムズ）",
           "url": "https://www.katano-times.com/archives/55502750.html",
-          "date": "2021-02"
+          "date": "2021-02",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -901,7 +936,8 @@
         {
           "title": "猫ズとキーズカフェのお知らせ（お店のブログ）",
           "url": "https://ameblo.jp/ishibashiya/theme-10102382024.html",
-          "date": ""
+          "date": "",
+          "type": "お店の発信"
         }
       ],
       "checked": "2026-11-29",
@@ -926,7 +962,8 @@
         {
           "title": "細井川駅「カフェロッサ」で楽しむランチ（ブルーホーム）",
           "url": "https://blog.blue-home.jp/gourmet/cafe/suminoe-caferossa-w918-20260405/",
-          "date": "2026-04"
+          "date": "2026-04",
+          "type": "記事"
         }
       ],
       "checked": "2026-11-29",
@@ -951,7 +988,8 @@
         {
           "title": "カフェ・バー・ムーン・キャットの口コミ（エキテン）",
           "url": "https://www.ekiten.jp/shop_6017275/review/",
-          "date": "2017-03"
+          "date": "2017-03",
+          "type": "口コミ"
         }
       ],
       "checked": "2026-11-29",
@@ -976,7 +1014,8 @@
         {
           "title": "喫茶 槍の口コミ（食べログ）",
           "url": "https://tabelog.com/osaka/A2705/A270501/27105811/dtlrvwlst/",
-          "date": "2023-10"
+          "date": "2023-10",
+          "type": "口コミ"
         }
       ],
       "checked": "2026-11-29",
@@ -1004,7 +1043,8 @@
         {
           "title": "マメキチ喫茶の口コミ（Retty）",
           "url": "https://retty.me/area/PRE27/ARE616/SUB9704/100001555351/46669297/",
-          "date": "2020-09"
+          "date": "2020-09",
+          "type": "口コミ"
         }
       ],
       "checked": "2026-11-29",
