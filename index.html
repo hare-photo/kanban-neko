@@ -93,6 +93,12 @@ h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0 0 2px; lette
 .stype { display: inline-block; font-size: .68rem; font-weight: 700; padding: 0 6px; border-radius: 4px; margin-right: 4px; background: var(--unknown-soft); color: var(--unknown); }
 .stype.t-shop { background: var(--good-soft); color: var(--good); }
 .stype.t-review { background: var(--past-soft); color: var(--past); }
+.prefrow { display: flex; align-items: center; gap: 10px; margin: 4px 0 8px; }
+.prefrow label { font-size: .85rem; font-weight: 700; color: var(--muted); flex-shrink: 0; }
+.prefrow select { flex: 1; min-width: 0; font: inherit; font-size: 1rem; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
+.locate { display: block; width: 100%; margin-bottom: 8px; font: inherit; font-size: .9rem; font-weight: 700; padding: 10px; border-radius: 10px; border: 1px solid var(--accent); background: var(--surface); color: var(--accent); cursor: pointer; }
+.locate:disabled { opacity: .6; cursor: wait; }
+.dist { font-weight: 700; color: var(--accent); }
 .count { color: var(--muted); font-size: .82rem; margin: 10px 2px; }
 
 .card {
@@ -160,8 +166,7 @@ details.log summary { cursor: pointer; font-weight: 700; font-size: .9rem; }
   <div class="search">
     <input id="q" type="search" placeholder="店名・地名・駅・猫の名前" aria-label="言葉で探す">
   </div>
-  <div class="chips" id="regions" role="group" aria-label="地方"></div>
-  <div class="chips sub" id="prefs" role="group" aria-label="都道府県" hidden></div>
+  <div class="prefrow"><label for="fPref">場所</label><select id="fPref"></select></div>
   <div class="chips sub" id="states" role="group" aria-label="猫の状態"></div>
   <details class="more" id="more">
     <summary><span>くわしく絞り込む・並べ替え<span class="badge" id="moreBadge" hidden></span></span></summary>
@@ -174,12 +179,14 @@ details.log summary { cursor: pointer; font-weight: 700; font-size: .9rem; }
         <option value="area">地域順</option>
         <option value="new">確認が新しい順</option>
         <option value="old">確認が古い順</option>
+        <option value="near">現在地から近い順</option>
       </select></label>
       <button type="button" class="reset" id="fReset">条件をすべて外す</button>
     </div>
   </details>
 
   <div id="mapBox" hidden>
+    <button type="button" class="locate" id="locate">📍 現在地のまわりを見る</button>
     <div id="map" aria-label="お店の地図"></div>
     <p class="maphint" id="mapHint"></p>
   </div>
@@ -257,23 +264,15 @@ function countBy(list, fn) {
 
 function drawFilters() {
   const shops = data.shops;
-  const r = $('regions'); r.innerHTML = '';
-  r.append(chip('すべて', region === 'すべて', () => { region = 'すべて'; pref = 'すべて'; render(); }, shops.length));
-  Object.entries(REGIONS).forEach(([name, prefs]) => {
-    const n = shops.filter(s => prefs.includes(s.pref)).length;
-    r.append(chip(name, region === name, () => { region = name; pref = 'すべて'; f.city = ''; render(); }, n));
-  });
-
-  const p = $('prefs'); p.innerHTML = '';
-  if (region === 'すべて') { p.hidden = true; }
-  else {
-    p.hidden = false;
-    const byPref = countBy(shops, s => s.pref);
-    p.append(chip(region + 'ぜんぶ', pref === 'すべて', () => { pref = 'すべて'; render(); }));
-    REGIONS[region].forEach(name => {
-      p.append(chip(shortPref(name), pref === name, () => { pref = name; f.city = ''; render(); }, byPref[name] || 0));
-    });
-  }
+  const byPref = countBy(shops, s => s.pref);
+  const sel = $('fPref');
+  const cur = pref !== 'すべて' ? 'P:' + pref : (region !== 'すべて' ? 'R:' + region : '');
+  sel.innerHTML = `<option value="">全国（${shops.length}）</option>` + Object.entries(REGIONS).map(([name, prefs]) => {
+    const n = prefs.reduce((t, x) => t + (byPref[x] || 0), 0);
+    return `<optgroup label="${esc(name)}"><option value="R:${esc(name)}">${esc(name)}ぜんぶ（${n}）</option>` +
+      prefs.map(x => `<option value="P:${esc(x)}">${esc(x)}（${byPref[x] || 0}）</option>`).join('') + '</optgroup>';
+  }).join('');
+  sel.value = cur;
 
   const st = $('states'); st.innerHTML = '';
   STATES.forEach(([key, label]) => st.append(chip(label, state === key, () => { state = key; render(); })));
@@ -339,6 +338,7 @@ function card(s) {
       ${s.kind ? `<span class="tag kind">${esc(s.kind)}</span>` : ''}
     </div>
     <h2 class="name">${esc(s.name)}</h2>
+    ${here && hasPos(s) ? `<p class="where"><span class="dist">現在地から約${fmtDist(distKm(s))}</span></p>` : ''}
     ${where ? `<p class="where">${esc(where)}</p>` : ''}
     ${s.cats || names ? `<div class="cat">${names}${esc(s.cats || '')}</div>` : ''}
     ${s.last_seen ? `<p class="seen">猫の様子が確認できた一番新しい時期：${fmtMonth(s.last_seen)}</p>` : ''}
@@ -356,6 +356,12 @@ function card(s) {
 const GMAPS_KEY = 'AIzaSyAOwCozJpHlgMcACg0dLP476qEll5rTOvg';
 
 let view = 'list', map = null, layer = null, fitKey = '';
+let here = null, hereMarker = null;   // 現在地（押したときだけ取る）
+const distKm = s => { const R = 6371, r = x => x * Math.PI / 180;
+  const a = Math.sin(r(s.lat - here.lat) / 2) ** 2 + Math.cos(r(here.lat)) * Math.cos(r(s.lat)) * Math.sin(r(s.lng - here.lng) / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(a)); };
+const fmtDist = km => km < 1 ? Math.round(km * 1000 / 50) * 50 + 'm' : (km < 10 ? km.toFixed(1) : Math.round(km)) + 'km';
+const START_ZOOM = 13, HERE_ZOOM = 15;
 let mode = '';            // 'g' = Google マップ、'l' = 無料の地図
 let gLoading = false, gFailed = false, gMarkers = [], gInfo = null;
 const hasPos = s => typeof s.lat === 'number' && typeof s.lng === 'number';
@@ -402,7 +408,7 @@ function setupGoogle() {
       });
       gInfo = new google.maps.InfoWindow();
       map.addListener('idle', () => { if (view === 'map') render(true); });
-      fitKey = ''; render();
+      fitKey = ''; render(); if (here) showHere();
     } catch (e) { googleFallback(); }
   };
   const sc = document.createElement('script');
@@ -443,10 +449,18 @@ function drawPins(list) {
         .bindPopup(popHtml(s)).addTo(layer);
     });
   }
-  // 絞り込みを変えたときだけ、表示範囲をピンに合わせる
+  // 地図を開いたとき：現在地があればそこを、なければお店が集まっている所を大きめに表示
+  // 絞り込みを変えたとき：当てはまるお店が全部入るように表示
   const key = [region, pref, state, $('q').value].join('|');
-  if (key === fitKey || !pts.length) return;
+  if (key === fitKey) return;
+  const first = fitKey === '';
   fitKey = key;
+  if (first && here) { moveTo(here.lat, here.lng, HERE_ZOOM); return; }
+  if (!pts.length) return;
+  if (first) {
+    const mid = a => { const v = a.slice().sort((x, y) => x - y); return v[Math.floor(v.length / 2)]; };
+    moveTo(mid(pts.map(s => s.lat)), mid(pts.map(s => s.lng)), START_ZOOM); return;
+  }
   if (mode === 'g') {
     if (pts.length === 1) { map.setCenter({ lat: pts[0].lat, lng: pts[0].lng }); map.setZoom(14); return; }
     const b = new google.maps.LatLngBounds();
@@ -459,6 +473,37 @@ function drawPins(list) {
   }
 }
 
+function moveTo(lat, lng, z) {
+  if (mode === 'g') { map.setCenter({ lat, lng }); map.setZoom(z); } else map.setView([lat, lng], z);
+}
+
+function showHere() {
+  if (!map || !here) return;
+  if (mode === 'g') {
+    if (hereMarker) hereMarker.setMap(null);
+    hereMarker = new google.maps.Marker({ position: here, map, title: '現在地', zIndex: 999,
+      icon: { path: google.maps.SymbolPath.CIRCLE, scale: 8, fillColor: '#1a73e8', fillOpacity: 1, strokeColor: '#fff', strokeWeight: 3 } });
+  } else {
+    if (hereMarker) hereMarker.remove();
+    hereMarker = L.circleMarker([here.lat, here.lng], { radius: 8, weight: 3, color: '#fff', fillColor: '#1a73e8', fillOpacity: 1 }).addTo(map);
+  }
+  moveTo(here.lat, here.lng, HERE_ZOOM);
+}
+
+function locate(quiet) {
+  if (!navigator.geolocation) { if (!quiet) $('mapHint').textContent = 'この端末では現在地を使えません。'; return; }
+  const btn = $('locate'); btn.disabled = true; btn.textContent = '📍 現在地を調べています…';
+  navigator.geolocation.getCurrentPosition(p => {
+    here = { lat: p.coords.latitude, lng: p.coords.longitude };
+    btn.disabled = false; btn.textContent = '📍 現在地のまわりを見る';
+    if (f.sort === 'area') f.sort = 'near';
+    showHere(); render();
+  }, () => {
+    btn.disabled = false; btn.textContent = '📍 現在地のまわりを見る';
+    if (!quiet) alert('現在地を取れませんでした。スマホの設定で、ブラウザ（Safari や Chrome）に位置情報を許可してください。');
+  }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
+}
+
 function setView(v) {
   view = v;
   $('vList').setAttribute('aria-pressed', v === 'list');
@@ -466,6 +511,10 @@ function setView(v) {
   $('mapBox').hidden = v !== 'map';
   if (v === 'map') { setupMap(); if (map) { if (mode === 'l') map.invalidateSize(); fitKey = ''; } }
   render();
+  // 前に位置情報を許可してくれている人だけ、地図を開いたときに自動で現在地へ（許可を聞く画面は出さない）
+  if (v === 'map' && !here && navigator.permissions) {
+    navigator.permissions.query({ name: 'geolocation' }).then(r => { if (r.state === 'granted') locate(true); }).catch(() => {});
+  }
 }
 
 document.addEventListener('click', e => {
@@ -480,7 +529,9 @@ document.addEventListener('click', e => {
 function render(fromMap) {
   if (!fromMap) drawFilters();
   let list = data.shops.filter(matches);
-  if (f.sort !== 'area') {
+  if (f.sort === 'near') {
+    if (here) list = list.slice().sort((a, b) => (hasPos(a) ? distKm(a) : 1e9) - (hasPos(b) ? distKm(b) : 1e9));
+  } else if (f.sort !== 'area') {
     const v = s => String(s.last_seen || '');
     list = list.slice().sort((a, b) => f.sort === 'new' ? v(b).localeCompare(v(a)) : (v(a) || '9999').localeCompare(v(b) || '9999'));
   }
@@ -517,6 +568,14 @@ function drawLog() {
 
 $('q').addEventListener('input', () => render());
 $('vList').addEventListener('click', () => setView('list'));
+$('locate').addEventListener('click', () => locate(false));
+$('fPref').addEventListener('change', e => {
+  const v = e.target.value; f.city = '';
+  if (!v) { region = 'すべて'; pref = 'すべて'; }
+  else if (v.startsWith('R:')) { region = v.slice(2); pref = 'すべて'; }
+  else { pref = v.slice(2); region = Object.keys(REGIONS).find(r => REGIONS[r].includes(pref)) || 'すべて'; }
+  render();
+});
 [['fYear', 'year'], ['fKind', 'kind'], ['fCity', 'city'], ['fSrc', 'src'], ['fSort', 'sort']].forEach(([id, k]) =>
   $(id).addEventListener('change', e => { f[k] = e.target.value; if (k === 'sort' && !f.sort) f.sort = 'area'; render(); }));
 $('fReset').addEventListener('click', () => { Object.assign(f, { year: '', kind: '', city: '', src: '', sort: 'area' }); render(); });
