@@ -1098,14 +1098,94 @@
       "note": "出典は2020年の口コミ。",
       "lat": 34.651871,
       "lng": 135.544083
+    },
+    {
+      "id": "s0039",
+      "name": "くろしを",
+      "kind": "居酒屋",
+      "pref": "大阪府",
+      "city": "大阪市大正区",
+      "area": "大阪",
+      "station": "大正駅",
+      "address": "大阪府大阪市大正区三軒家西1-17-2",
+      "cats": "店に「さつきちゃん」という看板娘の猫がいて、入口でお客を迎えると口コミにある。2025年10月の口コミにも元気な様子が書かれていると口コミにある。",
+      "cat_names": [
+        "さつき"
+      ],
+      "status": "現役",
+      "last_seen": "2025-10",
+      "sources": [
+        {
+          "title": "くろしを 口コミ（食べログ）",
+          "url": "https://tabelog.com/osaka/A2701/A270401/27025108/dtlrvwlst/B456580423/",
+          "date": "2025-10",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "",
+      "lat": 34.665405,
+      "lng": 135.478302
+    },
+    {
+      "id": "s0040",
+      "name": "カフェ&ランチてとら",
+      "kind": "カフェ",
+      "pref": "大阪府",
+      "city": "大阪市旭区",
+      "area": "大阪",
+      "station": "関目高殿駅",
+      "address": "大阪府大阪市旭区高殿6丁目9-18",
+      "cats": "看板にも描かれているかわいい猫のいるお店だったと口コミにある。",
+      "cat_names": [],
+      "status": "現役",
+      "last_seen": "2024-09",
+      "sources": [
+        {
+          "title": "カフェ&ランチてとら 口コミ（Yahoo!マップ）",
+          "url": "https://map.yahoo.co.jp/v3/place/OoP_WBOlGaw/review",
+          "date": "2024-09",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "猫の記述は口コミ1件のみ。住所と駅は検索結果の表示による。猫が今もいるかは未確認。",
+      "lat": 34.718452,
+      "lng": 135.543243
+    },
+    {
+      "id": "s0041",
+      "name": "黒ねこ",
+      "kind": "立ち飲み・居酒屋",
+      "pref": "大阪府",
+      "city": "大阪市住吉区",
+      "area": "大阪",
+      "station": "長居駅",
+      "address": "",
+      "cats": "看板猫はキジトラの「やんちゃさん」で、小さい頃に拾われた子と食べログのページにある。",
+      "cat_names": [
+        "やんちゃさん"
+      ],
+      "status": "現役",
+      "last_seen": "2018-09",
+      "sources": [
+        {
+          "title": "黒ねこ 口コミ（食べログ）",
+          "url": "https://tabelog.com/osaka/A2701/A270404/27070411/dtlrvwlst/89678064/",
+          "date": "2018-09",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "読んだページは移転前の情報で、訪問時は猫に会えていない。移転後の住所は未確認。猫が今もいるかは未確認。"
     }
   ],
   "areas": [
     {
-      "name": "大阪（前の表の候補・グーグルの口コミも確認）",
+      "name": "大阪",
       "pref": "大阪府",
       "checked": "2026-11-30",
-      "found": 36
+      "found": 39
     }
   ],
   "excluded": [
@@ -1366,6 +1446,76 @@
       "pref": "大阪府",
       "reason": "グーグルマップでお店が「閉店」になっている（2026-11-30確認）。台帳から外した。",
       "url": "https://maps.google.com/?cid=11638911496808526232&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "nekotto（ネコット）",
+      "pref": "大阪府",
+      "reason": "有料の貸切制の猫部屋がある猫ふれあい型の営業",
+      "url": "https://tabelog.com/osaka/A2701/A270108/27141636/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "Cafe＆Bar Manul",
+      "pref": "大阪府",
+      "reason": "猫とのふれあいが1時間550円の料金制で、猫カフェ型の営業",
+      "url": "https://www.hotpepper.jp/strJ004025232/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "ひまわり",
+      "pref": "大阪府",
+      "reason": "猫の記述は2011年の口コミのみで古く、店も移転済み",
+      "url": "https://tabelog.com/osaka/A2701/A270104/27055853/dtlrvwlst/B118116685/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "ネコネコ海賊団",
+      "pref": "大阪府",
+      "reason": "口コミで猫カフェのようだとされ、猫の名前や実在を示す記述が確認できない",
+      "url": "https://tabelog.com/osaka/A2701/A270406/27155664/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "からねこや",
+      "pref": "大阪府",
+      "reason": "閉店と食べログに表示されている",
+      "url": "https://tabelog.com/osaka/A2701/A270401/27065078/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "ヴィーガンカフェ月猫",
+      "pref": "大阪府",
+      "reason": "猫は店のモチーフ（看板・内装）で、生きた猫の記述がない",
+      "url": "https://tabelog.com/osaka/A2701/A270202/27144721/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "黒猫堂",
+      "pref": "大阪府",
+      "reason": "口コミは猫の看板のみで、生きた猫の記述がない",
+      "url": "https://map.yahoo.co.jp/v3/place/JtbTWnMY572/review",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "癒しの館 蕎麦処 仙酔庵",
+      "pref": "大阪府",
+      "reason": "猫の記述は2011年の口コミのみで古く、営業状況も確認できない",
+      "url": "https://tabelog.com/osaka/A2701/A270305/27016073/dtlrvwlst/3571877/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "シャノワール 鶴見緑地店",
+      "pref": "大阪府",
+      "reason": "黒猫のモチーフの店で、生きた猫の記述が確認できない",
+      "url": "https://tabelog.com/osaka/A2701/A270305/27003306/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "偶然見つけたねこ的飲み屋（長居の口コミ）",
+      "pref": "大阪府",
+      "reason": "黒ねこと同じ店の口コミのため、黒ねことしてまとめた",
+      "url": "https://tabelog.com/osaka/A2701/A270404/27070411/dtlrvwlst/89678064/",
       "checked": "2026-11-30"
     }
   ]
