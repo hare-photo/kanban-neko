@@ -1178,6 +1178,330 @@
       ],
       "checked": "2026-11-30",
       "note": "読んだページは移転前の情報で、訪問時は猫に会えていない。移転後の住所は未確認。猫が今もいるかは未確認。"
+    },
+    {
+      "id": "s0042",
+      "name": "猫のいるタイ古式マッサージサロン にゃんぐりら",
+      "kind": "タイ古式マッサージサロン",
+      "pref": "大阪府",
+      "city": "大阪市西区",
+      "area": "大阪",
+      "station": "阿波座駅",
+      "address": "大阪市西区靱本町3-8-14 阿波座フジビル6F",
+      "cats": "保護猫出身の小梅がお店の看板猫で、オープン時に迎えられたとお店の公式ページにある。猫アレルギーの人は来店を断られると案内にある。",
+      "cat_names": [
+        "小梅"
+      ],
+      "status": "現役",
+      "last_seen": "2018-10",
+      "sources": [
+        {
+          "title": "猫のいるタイ古式マッサージサロン にゃんぐりら（公式）",
+          "url": "https://nyangri-la.com/",
+          "date": "2018-10",
+          "type": "お店の発信"
+        },
+        {
+          "title": "猫のいるタイ古式サロン にゃんぐりら（LINE）",
+          "url": "https://page.line.me/ebi5776x",
+          "date": "",
+          "type": "お店の発信"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "公式ページで日付のある最新の記載は2018年。完全予約制の1名施術のサロン。現在も営業・在籍かは要確認。",
+      "lat": 34.682396,
+      "lng": 135.486328
+    },
+    {
+      "id": "s0043",
+      "name": "ラッキーサロン（Lucky Salon）",
+      "kind": "美容室",
+      "pref": "大阪府",
+      "city": "大阪市浪速区",
+      "area": "大阪",
+      "station": "大国町駅",
+      "address": "大阪府大阪市浪速区元町3-8-27 ルミエール難波1003",
+      "cats": "サロンの看板猫としてラッキーがスタッフ欄で「癒し担当」と紹介されているとお店のページにある。",
+      "cat_names": [
+        "ラッキー"
+      ],
+      "status": "現役",
+      "last_seen": "",
+      "sources": [
+        {
+          "title": "ラッキーサロン（ホットペッパービューティー）",
+          "url": "https://beauty.hotpepper.jp/kr/slnH000821855/",
+          "date": "",
+          "type": "お店の発信"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "ページに日付なし。大国町駅徒歩7分、なんば駅徒歩10分。",
+      "lat": 34.660313,
+      "lng": 135.496674
+    },
+    {
+      "id": "s0044",
+      "name": "CONEXTION",
+      "kind": "ワインバー",
+      "pref": "大阪府",
+      "city": "大阪市北区",
+      "area": "大阪",
+      "station": "",
+      "address": "大阪府大阪市北区西天満4-8-7 千寿ビル1F",
+      "cats": "看板猫のコネキチジュニアちゃんが店内を走り回っており、会いに来る客もいると食べログの記事にある。",
+      "cat_names": [
+        "コネキチジュニア"
+      ],
+      "status": "現役",
+      "last_seen": "2015-01",
+      "sources": [
+        {
+          "title": "食べログ まとめ（CONEXTION）",
+          "url": "https://tabelog.com/matome/1094/",
+          "date": "2015-01",
+          "type": "記事"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "記事は2015年で古い。現在も在籍・営業しているか未確認。ページ上のエリア表示は東梅田。",
+      "lat": 34.697235,
+      "lng": 135.503952
+    },
+    {
+      "id": "s0045",
+      "name": "カタルテ",
+      "kind": "器のお店（長屋）",
+      "pref": "大阪府",
+      "city": "大阪市阿倍野区",
+      "area": "大阪",
+      "station": "",
+      "address": "大阪市阿倍野区桃ケ池町2-11-17",
+      "cats": "お店の看板猫エモンが、ときどき下りてきてお客さんを迎えると記事にある。",
+      "cat_names": [
+        "エモン"
+      ],
+      "status": "現役",
+      "last_seen": "2015-06",
+      "sources": [
+        {
+          "title": "so-ra.me カタルテ",
+          "url": "https://so-ra.me/blog/abeno/katarute/",
+          "date": "2015-06",
+          "type": "記事"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "記事は2015年で古い。現在の営業・在籍は未確認。",
+      "lat": 34.626366,
+      "lng": 135.519363
+    },
+    {
+      "id": "s0046",
+      "name": "ミナクルひろば",
+      "kind": "認知症カフェ",
+      "pref": "大阪府",
+      "city": "大阪市鶴見区",
+      "area": "大阪",
+      "station": "",
+      "address": "大阪市鶴見区緑1丁目18-23",
+      "cats": "喫茶スペースのある認知症カフェで、保護猫を飼っているとお店の案内にある。",
+      "cat_names": [],
+      "status": "現役",
+      "last_seen": "",
+      "sources": [
+        {
+          "title": "大阪市認知症情報（ミナクルひろば）",
+          "url": "http://www.osaka-ninchisho.jp/osakan/facility/detail/1366",
+          "date": "",
+          "type": "お店の発信"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "猫の名前・頭数は不明。誰でも入れて予約不要（大人500円）。火曜休み。通常の飲食店ではなく施設で、猫の写真などは未確認。",
+      "lat": 34.714985,
+      "lng": 135.563156
+    },
+    {
+      "id": "s0047",
+      "name": "カフェテラス 空",
+      "kind": "カフェ",
+      "pref": "大阪府",
+      "city": "泉佐野市",
+      "area": "大阪",
+      "station": "",
+      "address": "大阪府泉佐野市大木7",
+      "cats": "入口で自由気ままな猫たちが迎えてくれると観光案内の記事にある。口コミには、猫が2匹いる（2016年）、店内を猫が歩き回っていた（2022年）とある。",
+      "cat_names": [],
+      "status": "現役",
+      "last_seen": "2022-01",
+      "sources": [
+        {
+          "title": "カフェテラス 空（泉佐野観光）",
+          "url": "https://visitizumisanojpn.com/cafe-terrace-kuu/",
+          "date": "",
+          "type": "記事"
+        },
+        {
+          "title": "カフェテラス 空 - Retty",
+          "url": "https://retty.me/area/PRE27/ARE613/SUB61303/100000848519/",
+          "date": "2022-01",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "猫の名前は不明。記事では地域猫とも書かれ、常にいるとは限らない。最寄り駅は記載なし（バス停は犬鳴山）。",
+      "lat": 34.341843,
+      "lng": 135.378815
+    },
+    {
+      "id": "s0048",
+      "name": "炭火焼肉にくまさ 河内長野店",
+      "kind": "焼肉店",
+      "pref": "大阪府",
+      "city": "河内長野市",
+      "area": "大阪",
+      "station": "",
+      "address": "大阪府河内長野市西方添町12-2",
+      "cats": "看板猫「もふ」（オス・9歳）がいると記事にある。",
+      "cat_names": [
+        "もふ"
+      ],
+      "status": "現役",
+      "last_seen": "2021-04",
+      "sources": [
+        {
+          "title": "まいどなニュース",
+          "url": "https://maidonanews.jp/article/14335518",
+          "date": "2021-04",
+          "type": "記事"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "記事は2021年4月。現在も営業・在籍かは未確認。",
+      "lat": 34.456856,
+      "lng": 135.562439
+    },
+    {
+      "id": "s0049",
+      "name": "KAGUTOKO（カグトコ）",
+      "kind": "トリミングサロン",
+      "pref": "大阪府",
+      "city": "高石市",
+      "area": "大阪",
+      "station": "",
+      "address": "",
+      "cats": "看板猫が1匹いて、お客さんを迎えると店のスタッフ紹介ページにある。",
+      "cat_names": [],
+      "status": "現役",
+      "last_seen": "",
+      "sources": [
+        {
+          "title": "KAGUTOKO スタッフ紹介",
+          "url": "https://kagutoko.net/staff/",
+          "date": "",
+          "type": "お店の発信"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "住所・猫の名前・日付はページになし。犬猫のトリミングサロン（予約制の可能性）。"
+    },
+    {
+      "id": "s0050",
+      "name": "隠れ家CAFE&SALON SORA",
+      "kind": "カフェ",
+      "pref": "大阪府",
+      "city": "大阪市天王寺区",
+      "area": "大阪",
+      "station": "天王寺駅",
+      "address": "大阪府大阪市天王寺区堀越町9-20 ライオンズマンション天王寺303",
+      "cats": "看板猫の「ソラ」くん（ちゃん）が店内にいて、お客さんに近寄ってくると記事・口コミにある。",
+      "cat_names": [
+        "ソラ"
+      ],
+      "status": "現役",
+      "last_seen": "2026-09",
+      "sources": [
+        {
+          "title": "看板のない扉の先へ 天王寺『隠れ家CAFE&SALON SORA』",
+          "url": "https://hourouudonnin.net/entry/2026/05/01/102253",
+          "date": "2026-05",
+          "type": "記事"
+        },
+        {
+          "title": "隠れ家CAFE&SALON SORA 口コミ - 食べログ",
+          "url": "https://tabelog.com/osaka/A2701/A270203/27155436/dtlrvwlst/",
+          "date": "2026-09",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "マンションの一室で看板なし。",
+      "lat": 34.650387,
+      "lng": 135.514145
+    },
+    {
+      "id": "s0051",
+      "name": "くりやダイニング",
+      "kind": "古民家カフェ",
+      "pref": "大阪府",
+      "city": "大阪狭山市",
+      "area": "大阪",
+      "station": "",
+      "address": "大阪府大阪狭山市狭山3-2433-2",
+      "cats": "古民家カフェで、看板猫のナツちゃんが迎えてくれると記事にある。",
+      "cat_names": [
+        "ナツ"
+      ],
+      "status": "現役",
+      "last_seen": "",
+      "sources": [
+        {
+          "title": "くりやダイニング（hamoni）",
+          "url": "https://hamoni.jp/shop/PY3At96pfl35m5gTNOViQR50nmhpjNtR",
+          "date": "",
+          "type": "記事"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "記事の日付は不明（ページ内に2025年のイベント記載あり）。最寄り駅の記載なし。",
+      "lat": 34.505398,
+      "lng": 135.554688
+    },
+    {
+      "id": "s0052",
+      "name": "ヘルシー温泉タテバ",
+      "kind": "温泉（銭湯）",
+      "pref": "大阪府",
+      "city": "大阪市浪速区",
+      "area": "大阪",
+      "station": "",
+      "address": "大阪府大阪市浪速区桜川2-14-19",
+      "cats": "看板猫のララが、改装の音に苦情を言っているという投稿がお店の公式ブログにある。",
+      "cat_names": [
+        "ララ"
+      ],
+      "status": "現役",
+      "last_seen": "2026-04",
+      "sources": [
+        {
+          "title": "え、なにこの音…（タテバ公式ブログ）",
+          "url": "https://tateba.com/blog/i20260406115907/",
+          "date": "2026-04",
+          "type": "お店の発信"
+        },
+        {
+          "title": "タテバ公式X",
+          "url": "https://x.com/onsen_tateba/status/1979744310833844527",
+          "date": "2025-10",
+          "type": "お店の発信"
+        }
+      ],
+      "checked": "2026-11-30",
+      "note": "最寄り駅は芦原橋・桜川・芦原町など徒歩約10分と検索結果にあったが、読んだページでは未確認。猫が生きているかはブログの文面（苦情が出ている）から判断。",
+      "lat": 34.664082,
+      "lng": 135.48877
     }
   ],
   "areas": [
@@ -1185,7 +1509,7 @@
       "name": "大阪",
       "pref": "大阪府",
       "checked": "2026-11-30",
-      "found": 39
+      "found": 50
     }
   ],
   "excluded": [
@@ -1516,6 +1840,181 @@
       "pref": "大阪府",
       "reason": "黒ねこと同じ店の口コミのため、黒ねことしてまとめた",
       "url": "https://tabelog.com/osaka/A2701/A270404/27070411/dtlrvwlst/89678064/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "ジオラマ食堂（大阪文化館）",
+      "pref": "大阪府",
+      "reason": "保護猫160匹超の保護施設を兼ねた食堂で、保護猫施設にあたるため対象外",
+      "url": "https://note.com/yamatotransport/n/ndec264fa4067",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "catteria cloud nine",
+      "pref": "大阪府",
+      "reason": "猫ブースが別料金の猫カフェ（約5匹）のため対象外",
+      "url": "https://catcafemap.com/ja/cat-cafe/maren",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "日本橋の猫居酒屋（店名不明）",
+      "pref": "大阪府",
+      "reason": "店名が特定できず、読めるページでも確認できない",
+      "url": "https://www.instagram.com/reel/DIoQgttSZHz/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "喫茶Main house",
+      "pref": "大阪府",
+      "reason": "喫茶メインハウスの存在は確認できたが、猫がいると書かれた読めるページが見つからない",
+      "url": "https://www.instagram.com/p/CmRbSbMSu3c/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "猫樽（Café＆Bar猫樽）",
+      "pref": "大阪府",
+      "reason": "お店自身のX投稿に、猫は居ないとある（猫の居ない店）",
+      "url": "https://x.com/BARNekodaru/status/2043765710262768060",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "黒ねこ",
+      "pref": "大阪府",
+      "reason": "食べログで移転表記があり、来店時は猫が不在で写真のみ。現在の猫の在籍を確認できない",
+      "url": "https://tabelog.com/matome/13040/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "喫茶店ノネコ",
+      "pref": "大阪府",
+      "reason": "店舗を特定できるページが見つからず、猫の確認もできない",
+      "url": "https://www.tiktok.com/@cfilorvyyyl/video/7250454617992039681",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "アローズ（スーパー）泉佐野",
+      "pref": "大阪府",
+      "reason": "猫の存在を確認できたのはInstagramのみで読めず、読めた他のページに猫の記載なし",
+      "url": "https://sanopo.com/shop/arrows__official/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "ダマスクの風（ミューレンベルギア）",
+      "pref": "大阪府",
+      "reason": "お店は鹿児島県鹿屋市で大阪府外",
+      "url": "https://damask-wind.com/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "喫茶 まる",
+      "pref": "大阪府",
+      "reason": "読めたページに猫の記載が「目印」程度しかなく、本物の生きた猫か確認できない",
+      "url": "https://sanopo.com/shop/%E5%96%AB%E8%8C%B6%E3%80%80%E3%81%BE%E3%82%8B",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "喫茶 シスター",
+      "pref": "大阪府",
+      "reason": "店を特定できる読めるページがなく、猫の確認もできない（Instagramのみ）",
+      "url": "https://www.instagram.com/reel/DZw1SgBISk7/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "Cafestand little gem",
+      "pref": "大阪府",
+      "reason": "開店記事に猫の記載なし。猫はInstagramのみで確認できない",
+      "url": "https://sakai-news.jp/newface/insyoku/20250724_a089_cafestandlittlegem",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "創作居酒屋 ゆぅゆ",
+      "pref": "大阪府",
+      "reason": "猫と一緒に飲むことを売りにし、昼は予約制の猫カフェ＆サロンを営む猫との触れ合い業態",
+      "url": "https://sakai-news.jp/newface/insyoku/20230802_a017_yu",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "toto kitchen（トトキッチン）",
+      "pref": "大阪府",
+      "reason": "猫好き姉妹の店という紹介のみで、店に猫がいる記載なし",
+      "url": "https://www.instagram.com/p/DWxrpvOCWDc/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "えのぐ箱・喫茶十色",
+      "pref": "大阪府",
+      "reason": "公式ページ・検索で看板猫スズの記載を確認できない（Instagramのみ）",
+      "url": "https://d-kaga.com/enogu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "のせ・茶〜らん",
+      "pref": "大阪府",
+      "reason": "食べログの口コミは猫の置物が多いという内容で、生きた猫がいるとの記載を確認できず",
+      "url": "https://tabelog.com/osaka/A2706/A270605/27109000/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "お寿司屋（私市・名称不明）",
+      "pref": "大阪府",
+      "reason": "2017年の里親募集で、猫は店の近辺の屋外にいて店名も不明",
+      "url": "https://jmty.jp/osaka/pet-cat/article-7kmt9",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "猫のいるbar スニャック",
+      "pref": "大阪府",
+      "reason": "池袋（東京）の店で大阪府ではない",
+      "url": "https://www.instagram.com/p/DXRWbOYEUu5/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "café Accordion",
+      "pref": "大阪府",
+      "reason": "看板猫ゆずは別のお店（neneroro）の猫で、このお店の現在の猫は確認できず",
+      "url": "https://www.instagram.com/reel/DeLDmJ3Bowr/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "LEO",
+      "pref": "大阪府",
+      "reason": "お店を特定できず、バロン君の所在も確認できない",
+      "url": "https://www.facebook.com/Jimott.net/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "ひだまり（古民家喫茶）",
+      "pref": "大阪府",
+      "reason": "お店を特定できず、大阪府かも不明",
+      "url": "https://www.instagram.com/p/DczvGpEGv_n/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "えのぐ箱",
+      "pref": "大阪府",
+      "reason": "お店を特定できず、場所も不明",
+      "url": "https://www.instagram.com/p/DgVHHpYGPqT/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "猫雑貨と喫茶 Tabby",
+      "pref": "大阪府",
+      "reason": "岩手県一関市のお店で大阪府ではない",
+      "url": "https://cafetabby.com/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "ネコシャク",
+      "pref": "大阪府",
+      "reason": "見つかったのは東京・八丁堀のビストロで、大阪のお店と確認できない",
+      "url": "https://www.instagram.com/nekoshaku8/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "コーヒー店/八潮カフェ（ログハウス）",
+      "pref": "大阪府",
+      "reason": "八潮は埼玉県のお店（珈琲屋OBログ八潮）で大阪府ではない",
+      "url": "https://yashion.jp/shop/17382/",
       "checked": "2026-11-30"
     }
   ]
