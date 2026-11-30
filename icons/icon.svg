@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="0" fill="#9a5a2a"/>
+  <!-- 猫の顔（耳・顔・目・鼻・ひげ） -->
+  <g transform="translate(256 286)">
+    <path d="M-150 -40 L-138 -190 L-50 -112 Z" fill="#f6f1ea"/>
+    <path d="M150 -40 L138 -190 L50 -112 Z" fill="#f6f1ea"/>
+    <path d="M-128 -70 L-122 -158 L-72 -112 Z" fill="#e9b9a0"/>
+    <path d="M128 -70 L122 -158 L72 -112 Z" fill="#e9b9a0"/>
+    <ellipse cx="0" cy="0" rx="168" ry="140" fill="#f6f1ea"/>
+    <ellipse cx="-62" cy="-12" rx="20" ry="28" fill="#231c15"/>
+    <ellipse cx="62" cy="-12" rx="20" ry="28" fill="#231c15"/>
+    <circle cx="-55" cy="-22" r="7" fill="#fff"/>
+    <circle cx="69" cy="-22" r="7" fill="#fff"/>
+    <path d="M-16 34 L16 34 L0 52 Z" fill="#d9846a"/>
+    <path d="M0 52 Q-14 76 -34 66 M0 52 Q14 76 34 66" stroke="#231c15" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <g stroke="#231c15" stroke-width="6" stroke-linecap="round">
+      <line x1="-80" y1="40" x2="-180" y2="22"/><line x1="-80" y1="58" x2="-178" y2="66"/>
+      <line x1="80" y1="40" x2="180" y2="22"/><line x1="80" y1="58" x2="178" y2="66"/>
+    </g>
+  </g>
+</svg>
