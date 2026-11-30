@@ -167,12 +167,12 @@ details.log summary { cursor: pointer; font-weight: 700; font-size: .9rem; }
     <input id="q" type="search" placeholder="店名・地名・駅・猫の名前" aria-label="言葉で探す">
   </div>
   <div class="prefrow"><label for="fPref">場所</label><select id="fPref"></select></div>
+  <div class="chips sub" id="kinds" role="group" aria-label="お店の種類"></div>
   <div class="chips sub" id="states" role="group" aria-label="猫の状態"></div>
   <details class="more" id="more">
     <summary><span>くわしく絞り込む・並べ替え<span class="badge" id="moreBadge" hidden></span></span></summary>
     <div class="grid">
       <label>猫を確認した年<select id="fYear"></select></label>
-      <label>お店の種類<select id="fKind"></select></label>
       <label>市区町村<select id="fCity"></select></label>
       <label>出典の種類<select id="fSrc"></select></label>
       <label>並べ替え<select id="fSort">
@@ -223,9 +223,12 @@ const KINDS = [
   ['バー・居酒屋', /バー|bar|居酒屋|呑み|喫酒/i],
   ['食事のお店', /食堂|カレー|タコス|定食|ビストロ|料理|ランチ/i],
   ['宿', /ホテル|宿|ホステル|旅館/i],
-  ['本・雑貨・その他', /本|書|図書館|雑貨|用品|ギャラリー/i]
+  ['本・雑貨', /本屋|書店|図書館|雑貨|古道具|器|ギャラリー/i],
+  ['美容・サロン', /美容|サロン|エステ|整体|マッサージ|トリミング|ヘア|hair/i],
+  ['そのほかのお店', /./]
 ];
-const kindsOf = s => { const t = [s.kind, s.name].join(' '); const k = KINDS.filter(([, re]) => re.test(t)).map(([n]) => n); return k.length ? k : ['本・雑貨・その他']; };
+// 1軒が2つの種類に入ることもある。どれにも当たらなければ「そのほかのお店」
+const kindsOf = s => { const t = [s.kind, s.name].join(' '); const k = KINDS.slice(0, -1).filter(([, re]) => re.test(t)).map(([n]) => n); return k.length ? k : ['そのほかのお店']; };
 const SRC_TYPES = { '記事': '', 'お店の発信': 't-shop', '口コミ': 't-review' };
 const yearOf = s => { const m = String(s.last_seen || '').match(/^(\d{4})/); return m ? Number(m[1]) : null; };
 const yearKey = s => { const y = yearOf(s); return y == null ? 'なし' : (y <= 2020 ? '〜2020' : String(y)); };
@@ -294,13 +297,15 @@ function drawSelects() {
   if (yc['なし']) years.push(['なし', '時期がわからない', yc['なし']]);
   fill('fYear', f.year, years, 'すべての年');
   const kc = {}; inArea.forEach(s => kindsOf(s).forEach(k => kc[k] = (kc[k] || 0) + 1));
-  fill('fKind', f.kind, KINDS.map(([n]) => n).filter(n => kc[n]).map(n => [n, n, kc[n]]), 'すべての種類');
+  const kb = $('kinds'); kb.innerHTML = '';
+  kb.append(chip('すべての種類', !f.kind, () => { f.kind = ''; render(); }, inArea.length));
+  KINDS.map(([n]) => n).filter(n => kc[n] || f.kind === n).forEach(n => kb.append(chip(n, f.kind === n, () => { f.kind = n; render(); }, kc[n] || 0)));
   const cc = countBy(inArea.filter(s => s.city), s => s.city);
   fill('fCity', f.city, Object.keys(cc).sort((a, b) => a.localeCompare(b, 'ja')).map(c => [c, c, cc[c]]), 'すべての市区町村');
   const sc = {}; inArea.forEach(s => new Set((s.sources || []).map(x => x.type).filter(Boolean)).forEach(t => sc[t] = (sc[t] || 0) + 1));
   fill('fSrc', f.src, Object.keys(SRC_TYPES).filter(t => sc[t]).map(t => [t, t + 'がある', sc[t]]), 'すべての出典');
   $('fSort').value = f.sort;
-  const n = ['year', 'kind', 'city', 'src'].filter(k => f[k]).length;
+  const n = ['year', 'city', 'src'].filter(k => f[k]).length;
   $('moreBadge').hidden = !n; $('moreBadge').textContent = n ? n + '件' : '';
 }
 
@@ -576,7 +581,7 @@ $('fPref').addEventListener('change', e => {
   else { pref = v.slice(2); region = Object.keys(REGIONS).find(r => REGIONS[r].includes(pref)) || 'すべて'; }
   render();
 });
-[['fYear', 'year'], ['fKind', 'kind'], ['fCity', 'city'], ['fSrc', 'src'], ['fSort', 'sort']].forEach(([id, k]) =>
+[['fYear', 'year'], ['fCity', 'city'], ['fSrc', 'src'], ['fSort', 'sort']].forEach(([id, k]) =>
   $(id).addEventListener('change', e => { f[k] = e.target.value; if (k === 'sort' && !f.sort) f.sort = 'area'; render(); }));
 $('fReset').addEventListener('click', () => { Object.assign(f, { year: '', kind: '', city: '', src: '', sort: 'area' }); render(); });
 $('vMap').addEventListener('click', () => setView('map'));
