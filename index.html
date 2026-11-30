@@ -222,6 +222,16 @@ const REGIONS = {
 };
 const STATES = [['all','すべて'], ['現役','いま猫がいる'], ['過去','以前いた'], ['不明','わからない']];
 const STATE_LABEL = { '現役': ['now','いま猫がいる'], '過去': ['past','以前いた'], '不明': ['unknown','いるかわからない'] };
+// 「いま猫がいる」は、猫を確認できた一番新しい時期が1年半（18か月）以内のお店だけ（決まりの枠 3-2）。
+// それより古い、または時期が分からないお店は「わからない」として表示する（台帳からは消さない）。
+const FRESH_MONTHS = 18;
+const nowYM = (() => { const d = new Date(); return d.getFullYear() * 12 + d.getMonth() + 1; })();
+const effStatus = s => {
+  if (s.status !== '現役') return s.status || '不明';
+  const m = String(s.last_seen || '').match(/^(\d{4})(?:-(\d{1,2}))?/);
+  if (!m) return '不明';
+  return nowYM - (Number(m[1]) * 12 + Number(m[2] || 6)) <= FRESH_MONTHS ? '現役' : '不明';
+};
 
 // お店の種類は、台帳の「種類」の言葉から大まかに分ける（1軒が2つに入ることもある）
 const KINDS = [
@@ -284,7 +294,8 @@ function drawFilters() {
   sel.value = cur;
 
   const st = $('states'); st.innerHTML = '';
-  STATES.forEach(([key, label]) => st.append(chip(label, state === key, () => { state = key; render(); })));
+  const sc = countBy(shops, effStatus);
+  STATES.forEach(([key, label]) => st.append(chip(label, state === key, () => { state = key; render(); }, key === 'all' ? null : (sc[key] || 0))));
   drawSelects();
 }
 
@@ -318,7 +329,7 @@ function drawSelects() {
 function matches(s) {
   if (pref !== 'すべて') { if (s.pref !== pref) return false; }
   else if (region !== 'すべて' && !REGIONS[region].includes(s.pref)) return false;
-  if (state !== 'all' && (s.status || '不明') !== state) return false;
+  if (state !== 'all' && effStatus(s) !== state) return false;
   if (f.year && yearKey(s) !== f.year) return false;
   if (f.kind && !kindsOf(s).includes(f.kind)) return false;
   if (f.city && s.city !== f.city) return false;
@@ -330,7 +341,9 @@ function matches(s) {
 }
 
 function card(s) {
-  const [cls, label] = STATE_LABEL[s.status] || STATE_LABEL['不明'];
+  const st = effStatus(s);
+  const [cls, base] = STATE_LABEL[st] || STATE_LABEL['不明'];
+  const label = st === '不明' && s.last_seen ? `${base}（最後の確認：${fmtMonth(s.last_seen)}）` : base;
   const where = [s.city, s.station ? (/近く|徒歩|すぐ|分/.test(s.station) ? s.station : s.station + ' 近く') : ''].filter(Boolean).join('・');
   const names = (s.cat_names || []).length ? `<b>${esc(s.cat_names.join('、'))}</b>　` : '';
   const mapQ = encodeURIComponent([s.name, s.address || s.city || s.pref].filter(Boolean).join(' '));
@@ -380,7 +393,7 @@ const PIN = { '現役': '--good', '過去': '--past', '不明': '--unknown' };
 const cssVar = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 
 function popHtml(s) {
-  const label = (STATE_LABEL[s.status] || STATE_LABEL['不明'])[1];
+  const label = (STATE_LABEL[effStatus(s)] || STATE_LABEL['不明'])[1];
   const q = encodeURIComponent([s.name, s.address || s.city || s.pref].filter(Boolean).join(' '));
   return `<div class="pop"><b>${esc(s.name)}</b><span>${esc(label)}${s.kind ? '・' + esc(s.kind) : ''}</span><button type="button" data-go="${esc(s.id)}">くわしく見る ↓</button><a class="gmap" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener noreferrer">Googleマップ ↗</a></div>`;
 }
@@ -448,7 +461,7 @@ function drawPins(list) {
     pts.forEach(s => {
       const m = new google.maps.Marker({
         position: { lat: s.lat, lng: s.lng }, map, title: s.name,
-        icon: { path: google.maps.SymbolPath.CIRCLE, scale: 9, fillColor: cssVar(PIN[s.status] || PIN['不明']), fillOpacity: .95, strokeColor: '#fff', strokeWeight: 2 }
+        icon: { path: google.maps.SymbolPath.CIRCLE, scale: 9, fillColor: cssVar(PIN[effStatus(s)] || PIN['不明']), fillOpacity: .95, strokeColor: '#fff', strokeWeight: 2 }
       });
       m.addListener('click', () => { gInfo.setContent(popHtml(s)); gInfo.open({ anchor: m, map }); });
       gMarkers.push(m);
@@ -456,7 +469,7 @@ function drawPins(list) {
   } else {
     layer.clearLayers();
     pts.forEach(s => {
-      L.circleMarker([s.lat, s.lng], { radius: 9, weight: 2, color: '#fff', fillColor: cssVar(PIN[s.status] || PIN['不明']), fillOpacity: .95 })
+      L.circleMarker([s.lat, s.lng], { radius: 9, weight: 2, color: '#fff', fillColor: cssVar(PIN[effStatus(s)] || PIN['不明']), fillOpacity: .95 })
         .bindPopup(popHtml(s)).addTo(layer);
     });
   }
