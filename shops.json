@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "shops": [
     {
       "id": "s0001",
@@ -1666,14 +1666,40 @@
       "note": "二色浜駅から徒歩約13分",
       "lat": 34.439259,
       "lng": 135.347275
+    },
+    {
+      "id": "s0059",
+      "name": "ネコノアシアト",
+      "kind": "回転焼（大判焼き）専門店",
+      "pref": "大阪府",
+      "city": "藤井寺市",
+      "area": "大阪",
+      "station": "藤井寺駅",
+      "address": "大阪府藤井寺市小山新町",
+      "cats": "口コミに「看板猫ちゃんも可愛くて、インスタの投稿も楽しみにしています」とあり、お店に看板猫がいると口コミにある。",
+      "cat_names": [],
+      "status": "現役",
+      "last_seen": "2022-09",
+      "sources": [
+        {
+          "title": "Yahoo!マップ ネコノアシアト 口コミ",
+          "url": "https://map.yahoo.co.jp/v3/place/wDy-LZnNjj6/review/6shaWs9LTsOId7dbvWYnMA",
+          "date": "2022-09",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-12-01",
+      "note": "確認できたのは2022年9月の口コミ1件のみ。2025年6月の紹介記事には猫の記述なし。住所は番地まで不明。",
+      "lat": 34.581558,
+      "lng": 135.596008
     }
   ],
   "areas": [
     {
       "name": "大阪",
       "pref": "大阪府",
-      "checked": "2026-11-30",
-      "found": 56
+      "checked": "2026-12-01",
+      "found": 57
     }
   ],
   "excluded": [
@@ -2215,6 +2241,83 @@
       "reason": "2019年の記事で、ビル1階の店に来る外の猫（飼い主不明）。最近見かけないとも書かれ、店の猫とは言えない",
       "url": "https://www.line-hair.com/%E7%9C%8B%E6%9D%BF%E3%81%AD%E3%81%93/",
       "checked": "2026-11-30"
+    },
+    {
+      "name": "わんcafe",
+      "pref": "大阪府",
+      "reason": "食べログで閉店と記載。犬のカフェで猫の記述なし",
+      "url": "https://tabelog.com/osaka/A2707/A270705/27140102/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "喫茶ブーケ",
+      "pref": "大阪府",
+      "reason": "ページに猫の記述なし",
+      "url": "https://www.hotpepper.jp/strJ000477086/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "珈琲館ぴえろ",
+      "pref": "大阪府",
+      "reason": "ページに猫の記述なく、閉店表示あり",
+      "url": "https://www.hotpepper.jp/strJ000476649/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "キャット",
+      "pref": "大阪府",
+      "reason": "店名のみで、口コミに猫の記述なし",
+      "url": "https://map.yahoo.co.jp/v3/place/yDYgnO6B7m2",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "カフェゴハン",
+      "pref": "大阪府",
+      "reason": "読めた範囲に猫の記述なし",
+      "url": "https://map.yahoo.co.jp/v3/place/j6uBuF_WSzk",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "猫と喫茶と酒とアート karikari",
+      "pref": "大阪府",
+      "reason": "閉店と記載。生きた猫の記述も確認できず",
+      "url": "https://tabelog.com/osaka/A2701/A270404/27141447/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "カフェあずきなこ",
+      "pref": "大阪府",
+      "reason": "猫は器や小物のモチーフのみで、生きた猫の記述なし",
+      "url": "https://www.ekiten.jp/shop_6856059/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "猫とコーヒーとsevengrass ネコグラ",
+      "pref": "大阪府",
+      "reason": "店名に猫とあるのみで、生きた猫がいる記述を確認できず",
+      "url": "https://tabelog.com/osaka/A2705/A270502/27150669/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "喫茶フロイライン",
+      "pref": "大阪府",
+      "reason": "ページに猫の記述なし、営業状況不明",
+      "url": "https://www.hotpepper.jp/strJ000466962/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "喫茶キャッスル",
+      "pref": "大阪府",
+      "reason": "ページに猫の記述なし",
+      "url": "https://www.hotpepper.jp/strJ000466849/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "カフェ チタラ・チタラ",
+      "pref": "大阪府",
+      "reason": "ページに猫の記述なし",
+      "url": "https://www.hotpepper.jp/strJ000684650/",
+      "checked": "2026-12-01"
     }
   ]
 }
