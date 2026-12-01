@@ -1692,6 +1692,150 @@
       "note": "確認できたのは2022年9月の口コミ1件のみ。2025年6月の紹介記事には猫の記述なし。住所は番地まで不明。",
       "lat": 34.581558,
       "lng": 135.596008
+    },
+    {
+      "id": "s0060",
+      "name": "キッチンボウ",
+      "kind": "洋食店",
+      "pref": "大阪府",
+      "city": "茨木市",
+      "area": "大阪",
+      "station": "南茨木駅",
+      "address": "大阪府茨木市真砂1-3-1",
+      "cats": "「看板猫のきんちゃん」がいると口コミにある。",
+      "cat_names": [
+        "きんちゃん"
+      ],
+      "status": "現役",
+      "last_seen": "2015-07",
+      "sources": [
+        {
+          "title": "食べログ『看板猫がご機嫌やった』",
+          "url": "https://tabelog.com/osaka/A2706/A270604/27037376/dtlrvwlst/B104697170/?type=0",
+          "date": "2015-07",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-12-01",
+      "note": "口コミは2015年7月で古い。現在も猫がいるかは未確認。ジャンルは食べログの記載から未確定。",
+      "lat": 34.800999,
+      "lng": 135.574356
+    },
+    {
+      "id": "s0061",
+      "name": "アミーコ アミーカ",
+      "kind": "イタリアン",
+      "pref": "大阪府",
+      "city": "枚方市",
+      "area": "大阪",
+      "station": "枚方市駅",
+      "address": "大阪府枚方市川原町15-5 メゾンフラッグ1F",
+      "cats": "入り口にいつも椅子でくつろいでいる茶色の猫がいて、人が近付いても逃げないと口コミにある。",
+      "cat_names": [],
+      "status": "現役",
+      "last_seen": "2011-09",
+      "sources": [
+        {
+          "title": "食べログ『看板ねこちゃんに会いに行って来ました』",
+          "url": "https://tabelog.com/osaka/A2707/A270702/27014155/dtlrvwlst/B113121879/?type=0",
+          "date": "2011-09",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-12-01",
+      "note": "口コミは2011年9月でかなり古い。現在も猫がいるかは未確認。",
+      "lat": 34.816284,
+      "lng": 135.651428
+    },
+    {
+      "id": "s0062",
+      "name": "成田屋",
+      "kind": "おでん屋",
+      "pref": "大阪府",
+      "city": "大阪市西成区",
+      "area": "大阪",
+      "station": "動物園前駅",
+      "address": "大阪府大阪市西成区山王1-16-22",
+      "cats": "毎日ではないが白い猫がいて、おでんの器を温める箱の上に座っていると口コミにある。",
+      "cat_names": [],
+      "status": "現役",
+      "last_seen": "2012-03",
+      "sources": [
+        {
+          "title": "食べログ『看板猫がいるおでん屋』",
+          "url": "https://tabelog.com/osaka/A2701/A270206/27054770/dtlrvwlst/B15080300/?type=0",
+          "date": "2012-03",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-12-01",
+      "note": "口コミは2012年3月の訪問で古い。現在も猫がいるかは未確認。",
+      "lat": 34.648403,
+      "lng": 135.505615
+    },
+    {
+      "id": "s0063",
+      "name": "彩",
+      "kind": "喫茶店、食堂",
+      "pref": "大阪府",
+      "city": "四條畷市",
+      "area": "大阪",
+      "station": "四条畷駅",
+      "address": "大阪府四條畷市楠公1-11-51",
+      "cats": "食べログの写真に「お店の看板にゃんこ's」と題された看板猫の写真がある。口コミに「いつも看板ネコちゃんが、入り口にいてくれる」とあり、「猫好き喫茶」と評されていると口コミにある",
+      "cat_names": [],
+      "status": "現役",
+      "last_seen": "2025-04",
+      "sources": [
+        {
+          "title": "彩（食べログ）",
+          "url": "https://tabelog.com/osaka/A2707/A270704/27029823/",
+          "date": "2026-04",
+          "type": "口コミ"
+        },
+        {
+          "title": "彩 口コミ一覧（食べログ）",
+          "url": "https://tabelog.com/osaka/A2707/A270704/27029823/dtlrvwlst/?type=0",
+          "date": "2025-04",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-12-01",
+      "note": "2019年9月訪問の口コミには「今日は不在」とある。2025年4月の口コミは題名に「猫好き喫茶」とあるのみ。",
+      "lat": 34.732948,
+      "lng": 135.637527
+    },
+    {
+      "id": "s0064",
+      "name": "いちご畑の米夢ちゃん",
+      "kind": "パン・いちご園（カフェ）",
+      "pref": "大阪府",
+      "city": "南河内郡河南町",
+      "area": "大阪",
+      "station": "富田林西口駅",
+      "address": "大阪府南河内郡河南町寛弘寺1279",
+      "cats": "席の上に張られたシートの上で看板猫ちゃんが昼寝していたと口コミにある。ヤフーマップの口コミにも「看板猫ちゃんもいます」とある",
+      "cat_names": [],
+      "status": "現役",
+      "last_seen": "2022-04",
+      "sources": [
+        {
+          "title": "米粉を使ったパンとイチゴ（食べログ口コミ）",
+          "url": "https://tabelog.com/osaka/A2708/A270802/27099602/dtlrvwlst/B447749184/",
+          "date": "2022-04",
+          "type": "口コミ"
+        },
+        {
+          "title": "いちご畑の米夢ちゃん（Yahoo!マップ口コミ）",
+          "url": "https://map.yahoo.co.jp/v3/place/oljUuvunp1E/review",
+          "date": "",
+          "type": "口コミ"
+        }
+      ],
+      "checked": "2026-12-01",
+      "note": "最寄駅は食べログの距離表示（約2.2km）。最新の猫の目撃は2022年4月。",
+      "lat": 34.487137,
+      "lng": 135.614563
     }
   ],
   "areas": [
@@ -1699,7 +1843,7 @@
       "name": "大阪",
       "pref": "大阪府",
       "checked": "2026-12-01",
-      "found": 57
+      "found": 62
     }
   ],
   "excluded": [
@@ -2317,6 +2461,146 @@
       "pref": "大阪府",
       "reason": "ページに猫の記述なし",
       "url": "https://www.hotpepper.jp/strJ000684650/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "にゃんプチーノ",
+      "pref": "大阪府",
+      "reason": "保護猫カフェ・キャットホテルの業態のため対象外",
+      "url": "https://tabelog.com/osaka/A2701/A270203/27131000/dtlrvwlst/?type=0",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "福本商店",
+      "pref": "大阪府",
+      "reason": "猫への言及は口コミ1件の「看板猫に惹かれて来る猫好きさんいるかも」のみで、実在する猫を確認できない",
+      "url": "https://retty.me/area/PRE27/ARE627/SUB62704/100000276949/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "カフェバール poco a poco",
+      "pref": "大阪府",
+      "reason": "猫雑貨・猫の絵の記述のみで、生きた猫の記載なし",
+      "url": "https://tabelog.com/osaka/A2706/A270603/27079703/dtlrvwlst/B473822285/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "coronねこと暮らし",
+      "pref": "大阪府",
+      "reason": "ページに猫がいるとの記載がなく、口コミにも猫の言及なし",
+      "url": "https://tabelog.com/osaka/A2705/A270502/27152029/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "ねこぱんち",
+      "pref": "大阪府",
+      "reason": "猫は時計・看板の装飾のみで生きた猫の記載なし。掲載保留（営業状況未確認）",
+      "url": "https://tabelog.com/osaka/A2707/A270705/27096035/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "猫口商店 猫口カフェ",
+      "pref": "大阪府",
+      "reason": "クレープのキッチンカーで、看板猫の情報なし（所在も富田林市）",
+      "url": "https://map.yahoo.co.jp/v3/place/NTEvMCMI7SM",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "カフェ ユー",
+      "pref": "大阪府",
+      "reason": "看板猫の記載を確認できず",
+      "url": "https://map.yahoo.co.jp/v3/place/WdJm1ml8ac6",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "イルカ（河内長野）",
+      "pref": "大阪府",
+      "reason": "店を特定できず、猫の記載も確認できず",
+      "url": "https://www.hotpepper.jp/strJ000736335/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "シャノワール 本店",
+      "pref": "大阪府",
+      "reason": "黒猫は菓子（黒ねこのフィナンシェ等）で生きた猫の記載なし。掲載保留",
+      "url": "https://tabelog.com/osaka/A2707/A270704/27003310/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "猫のおもちゃ屋さんQuatre Chats",
+      "pref": "大阪府",
+      "reason": "猫のおもちゃを作る作家ショップで、店にいる猫の記載なし",
+      "url": "https://quatre-chats.com/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "ワンツリー・ヒルズカフェ",
+      "pref": "大阪府",
+      "reason": "猫の記述が見つからない（犬同伴の情報のみ）",
+      "url": "https://map.yahoo.co.jp/v3/place/oAe-BTl8FB2",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "来太郎",
+      "pref": "大阪府",
+      "reason": "猫の記述なし（口コミにあるのは犬）",
+      "url": "https://tabelog.com/osaka/A2708/A270802/27039899/dtlrvwlst/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "ぽぷり",
+      "pref": "大阪府",
+      "reason": "猫の記述なし（投稿者名に猫の字があるだけ）",
+      "url": "https://tabelog.com/osaka/A2708/A270802/27029343/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "アンジュール (un jour)",
+      "pref": "大阪府",
+      "reason": "閉店表示あり。口コミの猫はマークのみで実猫の記述なし",
+      "url": "https://tabelog.com/osaka/A2708/A270802/27061461/dtlrvwlst/B144691757/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "竹馬",
+      "pref": "大阪府",
+      "reason": "食べログで閉店と表示（看板猫こてつの口コミはあるが閉店済み）",
+      "url": "https://tabelog.com/osaka/A2701/A270404/27034713/dtlrvwlst/B482828490/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "ペーシェガット",
+      "pref": "大阪府",
+      "reason": "猫の記述が見つからない",
+      "url": "https://tabelog.com/osaka/A2705/A270502/27067699/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "シャンボール",
+      "pref": "大阪府",
+      "reason": "猫の記述が見つからない",
+      "url": "https://www.hotpepper.jp/strJ000469811/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "ぬるっとドルフィン口コミ（米粉パンとイチゴ）",
+      "pref": "大阪府",
+      "reason": "いちご畑の米夢ちゃんと同じ店の口コミのため重複",
+      "url": "https://tabelog.com/osaka/A2708/A270802/27099602/dtlrvwlst/B447749184/",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "cafe コトノハ",
+      "pref": "大阪府",
+      "reason": "猫の記述なし（看板犬のみ）",
+      "url": "https://cafe-kotonoha.com/access.html",
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "山ぶきの里",
+      "pref": "大阪府",
+      "reason": "口コミに猫の記述なし（猫師は投稿者名）",
+      "url": "https://tabelog.com/osaka/A2708/A270802/27024481/dtlrvwlst/B248754798/",
       "checked": "2026-12-01"
     }
   ]
